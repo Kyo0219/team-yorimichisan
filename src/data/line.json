@@ -1,0 +1,24 @@
+{
+  "id": "tokyo-tozai",
+  "operator": "東京メトロ",
+  "name": "東京メトロ東西線",
+  "shortName": "東西線",
+  "color": "#4194ad",
+  "note": "",
+  "sourceUrl": "https://www.tokyometro.jp/station/line_tozai/index.html",
+  "checkedAt": "2026-12-17",
+  "stations": [
+    { "id": "JC06", "code": "T01", "name": "中野" },
+    { "id": "T02", "code": "T02", "name": "落合" },
+    { "id": "T03", "code": "T03", "name": "高田馬場" },
+    { "id": "T04", "code": "T04", "name": "早稲田" },
+    { "id": "T05", "code": "T05", "name": "神楽坂" },
+    { "id": "T06", "code": "T06", "name": "飯田橋" },
+    { "id": "T07", "code": "T07", "name": "九段下" },
+    { "id": "T08", "code": "T08", "name": "竹橋" },
+    { "id": "T09", "code": "T09", "name": "大手町" },
+    { "id": "T10", "code": "T10", "name": "日本橋" },
+    { "id": "T11", "code": "T11", "name": "茅場町" },
+    { "id": "T12", "code": "T12", "name": "門前仲町" }
+  ]
+}

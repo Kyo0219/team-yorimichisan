@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tokyu-toyoko",
+    "operator": "東急電鉄",
+    "name": "東急東横線",
+    "shortName": "東横線",
+    "color": "#c94b55",
+    "note": "急行などの通過駅には各駅停車をご利用ください。",
+    "sourceUrl": "https://www.tokyu.co.jp/railway/ty/",
+    "checkedAt": "2026-12-17",
+    "stations": [
+      { "id": "JY20", "code": "TY01", "name": "渋谷" },
+      { "id": "TY02", "code": "TY02", "name": "代官山" },
+      { "id": "TY03", "code": "TY03", "name": "中目黒" },
+      { "id": "TY04", "code": "TY04", "name": "祐天寺" },
+      { "id": "TY05", "code": "TY05", "name": "学芸大学" },
+      { "id": "TY06", "code": "TY06", "name": "都立大学" },
+      { "id": "TY07", "code": "TY07", "name": "自由が丘" },
+      { "id": "TY08", "code": "TY08", "name": "田園調布" },
+      { "id": "TY09", "code": "TY09", "name": "多摩川" },
+      { "id": "TY10", "code": "TY10", "name": "新丸子" },
+      { "id": "JS15", "code": "TY11", "name": "武蔵小杉" },
+      { "id": "TY12", "code": "TY12", "name": "元住吉" },
+      { "id": "TY13", "code": "TY13", "name": "日吉" },
+      { "id": "TY14", "code": "TY14", "name": "綱島" },
+      { "id": "TY15", "code": "TY15", "name": "大倉山" },
+      { "id": "TY16", "code": "TY16", "name": "菊名" },
+      { "id": "TY17", "code": "TY17", "name": "妙蓮寺" },
+      { "id": "TY18", "code": "TY18", "name": "白楽" },
+      { "id": "TY19", "code": "TY19", "name": "東白楽" },
+      { "id": "TY20", "code": "TY20", "name": "反町" },
+      { "id": "JK12", "code": "TY21", "name": "横浜" }
+    ]
+  }
+]

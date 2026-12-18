@@ -1,0 +1,230 @@
+[
+  {
+    "stationId": "T03",
+    "file": "kanda-river.webp",
+    "title": "高田馬場の神田川",
+    "author": "Asanagi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanda_River_at_Todahira_Bridge_2021-11-14.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Kanda River at Todahira Bridge 2021-11-14.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T03",
+    "spotId": "waseda-shochiku",
+    "file": "waseda-shochiku.webp",
+    "title": "夜の早稲田松竹",
+    "author": "山田晴通",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waseda-Shochiku_cinema,_Takadanobaba,_Tokyo._Photographed_2024-12-06.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Waseda-Shochiku cinema, Takadanobaba, Tokyo. Photographed 2024-12-06.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T04",
+    "file": "waseda-campus.webp",
+    "title": "秋の早稲田キャンパス",
+    "author": "Kakidai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waseda_University_2014.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Waseda University 2014.JPG」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T04",
+    "spotId": "haruki-library",
+    "file": "waseda-literature.webp",
+    "title": "早稲田大学国際文学館",
+    "author": "Beryllium Transistor",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Waseda_International_House_of_Literature.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「The Waseda International House of Literature.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T05",
+    "file": "kagurazaka.webp",
+    "title": "神楽坂の石畳の路地",
+    "author": "Kabacchi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kagurazaka_street_2.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Wikimedia Commons「Kagurazaka street 2.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T05",
+    "spotId": "akagi-shrine",
+    "file": "akagi.webp",
+    "title": "赤城神社の拝殿",
+    "author": "Guilhem Vellut",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akagi_jinja_Tokyo.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Wikimedia Commons「Akagi jinja Tokyo.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T06",
+    "spotId": "sotobori-park",
+    "file": "iidabashi.webp",
+    "title": "飯田橋の外濠",
+    "author": "Daderot",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_Cafe_-_Tokyo,_Japan_-_DSC04895.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Canal Cafe - Tokyo, Japan - DSC04895.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T06",
+    "spotId": "canal-cafe",
+    "file": "canal-cafe.webp",
+    "title": "カナルカフェのデッキ",
+    "author": "Daderot",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_Cafe_-_Tokyo,_Japan_-_DSC04919.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Canal Cafe - Tokyo, Japan - DSC04919.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T07",
+    "spotId": "chidorigafuchi",
+    "file": "chidorigafuchi.webp",
+    "title": "春の千鳥ヶ淵",
+    "author": "Raita Futo",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanami_in_Chidorigafuchi_(45966829765).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Wikimedia Commons「Hanami in Chidorigafuchi (45966829765).jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T07",
+    "spotId": "kudan-tullys",
+    "file": "kudan-terrace.webp",
+    "title": "九段会館テラスの外観",
+    "author": "Syced",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudan_Kaikan_Terrace_(15317).jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Kudan Kaikan Terrace (15317).jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T08",
+    "spotId": "kitanomaru",
+    "file": "kitanomaru.webp",
+    "title": "北の丸公園の木立",
+    "author": "Eryn Vorn",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Alley_-Kitanomaru_Park.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Wikimedia Commons「Green Alley -Kitanomaru Park.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T08",
+    "spotId": "momat",
+    "file": "momat.webp",
+    "title": "東京国立近代美術館",
+    "author": "Kakidai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Modern_Art_Tokyo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「National Museum of Modern Art Tokyo.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T09",
+    "spotId": "otemon",
+    "file": "otemon.webp",
+    "title": "皇居東御苑の大手門",
+    "author": "RSSFSO",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%9A%87%E5%B1%85%E3%83%BB%E5%A4%A7%E6%89%8B%E9%96%80.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「皇居・大手門.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T09",
+    "spotId": "otemachi-forest",
+    "file": "otemachi-forest.webp",
+    "title": "大手町の森",
+    "author": "Souka Kinmei",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%89%8B%E7%94%BA%E3%81%AE%E6%A3%AE(%E5%B7%A6%E5%81%B4%E3%81%AB%E7%9F%B3%E5%9E%A3%E3%81%A8%E6%AD%A9%E9%81%93%E3%81%8C%E8%A6%8B%E3%81%88%E3%82%8B).jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「大手町の森(左側に石垣と歩道が見える).jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T04",
+    "spotId": "soseki-park",
+    "file": "soseki-park.webp",
+    "title": "漱石公園の猫塚",
+    "author": "Asanagi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nekozuka_2017-10-08.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Nekozuka 2017-10-08.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T04",
+    "spotId": "soseki-exhibition",
+    "file": "soseki-exhibition.webp",
+    "title": "新宿区立漱石山房記念館",
+    "author": "Asanagi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natsume_Soseki_Memorial_Museum_2017-10-08.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Natsume Soseki Memorial Museum 2017-10-08.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T05",
+    "spotId": "akomeya-kagurazaka",
+    "file": "akomeya-kagurazaka.webp",
+    "title": "AKOMEYA TOKYO in la kagū",
+    "author": "Suikotei",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKOMEYA_TOKYO_in_la_kag%C5%AB.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「AKOMEYA TOKYO in la kagū.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T06",
+    "spotId": "science-museum-tus",
+    "file": "science-museum-tus.webp",
+    "title": "東京理科大学 近代科学資料館",
+    "author": "Daderot",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ridai_Museum_of_Modern_Science_-_Tokyo,_Japan_-_DSC04697.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Ridai Museum of Modern Science - Tokyo, Japan - DSC04697.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T06",
+    "spotId": "printing-museum",
+    "file": "printing-museum.webp",
+    "title": "印刷博物館の入口（2007年撮影）",
+    "author": "Dddeco at Japanese Wikipedia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Printing-museum.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Printing-museum.jpg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。変換後も同じライセンスで配布。"
+  },
+  {
+    "stationId": "T07",
+    "spotId": "showakan",
+    "file": "showakan.webp",
+    "title": "お濠から望む昭和館",
+    "author": "Nesnad",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Showa_Memorial_Museum_-_2024_Feb_16_various.jpeg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「National Showa Memorial Museum - 2024 Feb 16 various.jpeg」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "T08",
+    "spotId": "archives",
+    "file": "archives.webp",
+    "title": "国立公文書館 東京本館",
+    "author": "Daderot",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Archives_of_Japan_-_Tokyo,_Japan_-_DSC06527.JPG",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「National Archives of Japan - Tokyo, Japan - DSC06527.JPG」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  }
+]

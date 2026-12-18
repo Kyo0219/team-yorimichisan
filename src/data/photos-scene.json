@@ -1,0 +1,228 @@
+[
+  {
+    "stationId": "T07",
+    "file": "scene-t07-0.webp",
+    "title": "九段下駅の4番出入口",
+    "author": "Kansai-good",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kudanshita-station-Exit4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Kudanshita-station-Exit4.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "T08",
+    "file": "scene-t08-0.webp",
+    "title": "竹橋駅の1a出入口",
+    "author": "Tokyo-Good",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takebashi-Station-Exit1a.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Takebashi-Station-Exit1a.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "T09",
+    "file": "scene-t09-0.webp",
+    "title": "大手町駅のB9b出入口",
+    "author": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Otemachi-STA_B9b-Entrance.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Tokyo-Metro Otemachi-STA B9b-Entrance.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JY01",
+    "file": "scene-jy01-0.webp",
+    "title": "東京駅の丸の内駅舎",
+    "author": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-STA_Marunouchi-Entrance_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Tokyo-STA Marunouchi-Entrance 2023.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JY01",
+    "file": "scene-jy01-3.webp",
+    "title": "インターメディアテク入口",
+    "author": "Kestrel",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intermediatheque_P7159895a.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Intermediatheque P7159895a.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。",
+    "spotId": "tokyo-intermediatheque"
+  },
+  {
+    "stationId": "JY05",
+    "file": "scene-jy05-1.webp",
+    "title": "上野の森さくらテラスの外観",
+    "author": "妖精書士",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ueno_no_mori-Sakuraterrace_20151025.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Ueno no mori-Sakuraterrace 20151025.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。",
+    "spotId": "ueno-sakura-tullys"
+  },
+  {
+    "stationId": "JY29",
+    "file": "scene-jy29-0.webp",
+    "title": "新橋駅の風景（2019年撮影）",
+    "author": "Lombroso",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Shimbashi_Station_(2019-05-04)_07.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「JR Shimbashi Station (2019-05-04) 07.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JY13",
+    "file": "scene-jy13-0.webp",
+    "title": "池袋駅東口の風景",
+    "author": "Asanagi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_entrance_of_Ikebukuro_Station_2026-10-08.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「East entrance of Ikebukuro Station 2026-10-08.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。"
+  },
+  {
+    "stationId": "JY13",
+    "file": "scene-jy13-2.webp",
+    "title": "ジュンク堂書店 池袋本店の外観",
+    "author": "Rs1421",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junkudo-Bookstore-Ikebukuro-01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Junkudo-Bookstore-Ikebukuro-01.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。",
+    "spotId": "ikebukuro-junkudo"
+  },
+  {
+    "stationId": "JC03",
+    "file": "scene-jc03-0.webp",
+    "title": "明治大学駿河台キャンパス（左が博物館のあるアカデミーコモン）",
+    "author": "先従隗始",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiji_University_20211126.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Meiji University 20211126.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。",
+    "spotId": "meiji-museum"
+  },
+  {
+    "stationId": "JC06",
+    "file": "scene-jc06-0.webp",
+    "title": "中野駅北口（2012年撮影）",
+    "author": "Rsa",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Nakano_Station_North_Entrance_20120728.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Tokyo Nakano Station North Entrance 20120728.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JC11",
+    "file": "scene-jc11-0.webp",
+    "title": "吉祥寺駅前の風景",
+    "author": "やねまか",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%8A%E4%BA%AC%E7%8E%8B%E5%90%89%E7%A5%A5%E5%AF%BA%E3%83%BB%E3%82%A2%E3%83%88%E3%83%AC%E5%90%89%E7%A5%A5%E5%AF%BA.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「キラリナ京王吉祥寺・アトレ吉祥寺.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。"
+  },
+  {
+    "stationId": "JK12",
+    "file": "scene-jk12-0.webp",
+    "title": "横浜駅の全景（2024年撮影）",
+    "author": "Sakura Torch",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_Station_20240630.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Yokohama Station 20240630.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。"
+  },
+  {
+    "stationId": "JA14",
+    "file": "scene-ja14-0.webp",
+    "title": "十条駅の北口",
+    "author": "17歳の凡人",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WIN_%E5%8D%81%E6%9D%A1%E9%A7%85%E5%8C%97%E5%8F%A3_20261107_10_55_01_Pro.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「WIN 十条駅北口 20261107 10 55 01 Pro.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。"
+  },
+  {
+    "stationId": "F15",
+    "file": "scene-f15-2.webp",
+    "title": "東急プラザ原宿「ハラカド」の外観",
+    "author": "lazy fri13th",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harajuku_harakado_(53946033526).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "note": "Wikimedia Commons「Harajuku harakado (53946033526).jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。",
+    "spotId": "harakado-cover"
+  },
+  {
+    "stationId": "C06",
+    "file": "scene-c06-0.webp",
+    "title": "赤坂駅の1番出入口",
+    "author": "Kansai-good",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-metro-Akasaka-station-Exit1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Tokyo-metro-Akasaka-station-Exit1.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "Y10",
+    "file": "scene-y10-1.webp",
+    "title": "豊島区立中央図書館のあるライズアリーナビル",
+    "author": "あばさー",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rise_Arena_Building.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "note": "Wikimedia Commons「Rise Arena Building.JPG」。幅800pxでWebPに変換。画面によって写真の一部を表示。",
+    "spotId": "toshima-central-library"
+  },
+  {
+    "stationId": "TY07",
+    "file": "scene-ty07-0.webp",
+    "title": "自由が丘駅の正面口",
+    "author": "Comyu",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TKK_jiyugaoka-station_main-entrance.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「TKK jiyugaoka-station main-entrance.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JY20",
+    "file": "scene-jy20-0.webp",
+    "title": "渋谷駅の北側からの眺め",
+    "author": "ノーマルエディタ",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_Station_North_2026.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Shibuya Station North 2026.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "M09",
+    "file": "scene-m09-0.webp",
+    "title": "新宿三丁目駅のA1出入口",
+    "author": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinjuku-sanchome-STA_Entrance-A1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Shinjuku-sanchome-STA Entrance-A1.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "TY03",
+    "file": "scene-ty03-0.webp",
+    "title": "中目黒駅の風景（2014年撮影）",
+    "author": "Aw1805",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naka-Meguro_Station_2014.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Naka-Meguro Station 2014.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  },
+  {
+    "stationId": "JY03",
+    "file": "scene-jy03-0.webp",
+    "title": "秋葉原駅の風景",
+    "author": "ヒタチギ",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRAkihabara_station.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「JRAkihabara station.jpg」。幅800pxでWebPに変換。画面によって写真の一部を表示。同じライセンスで配布。"
+  }
+]

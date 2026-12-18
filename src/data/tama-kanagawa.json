@@ -1,0 +1,330 @@
+[
+  {
+    "id": "local-tachikawa-akebono",
+    "stationId": "s1130325",
+    "name": "国営昭和記念公園 みどりの文化ゾーン",
+    "genre": "散歩",
+    "action": "あけぼの口から花みどり文化センターまで散歩しよう。屋根や壁まで緑に覆われた建物に注目。",
+    "exit": "JR立川駅北口（あけぼの口まで）",
+    "walkMinutes": 10,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "みどりの文化ゾーンの屋外散策は無料。記念館や有料エリアは含みません。",
+    "hours": "8:30〜16:30（2027年2月から9:30〜16:30）。12/31・1/1と1月第3月曜〜同週金曜は休園。2027年2月からは6〜9月・12〜2月の火曜も休園（祝日などは次の平日）。",
+    "closedDays": [],
+    "closedRanges": [
+      {
+        "from": "2026-12-31",
+        "until": "2027-01-01"
+      },
+      {
+        "from": "2027-01-18",
+        "until": "2027-01-22"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "リフレッシュ",
+      "写真"
+    ],
+    "sourceUrl": "https://www.showakinen-koen.jp/about-park/",
+    "additionalUrls": [
+      "https://www.showakinen-koen.jp/park-information/schedule/",
+      "https://www.showakinen-koen.jp/access/",
+      "https://www.showakinen-koen.jp/facility/facility-538/"
+    ],
+    "mapQuery": "国営昭和記念公園 あけぼの口",
+    "checkedAt": "2026-12-18",
+    "closedDates": [
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-24"
+    ]
+  },
+  {
+    "id": "local-kokubunji-park",
+    "stationId": "s1131106",
+    "name": "都立武蔵国分寺公園",
+    "genre": "散歩",
+    "action": "一周500mの丸い芝生広場をぐるり。鉄道学園の頃から残る大きなケヤキを探してみよう。",
+    "exit": "JR・西武国分寺駅（泉町二丁目方面）",
+    "walkMinutes": 10,
+    "stayMinutes": 18,
+    "priceYen": 0,
+    "priceNote": "入園無料。一部の施設は有料です。",
+    "hours": "常時開園。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://musashinoparks.com/kouen/about-musasikoku/",
+    "mapQuery": "都立武蔵国分寺公園",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-hachioji-central-park",
+    "stationId": "s1130620",
+    "name": "桑都の杜 八王子中央公園",
+    "genre": "散歩",
+    "action": "緑の中にある八つの小山を数えてみよう。帰りは芝生の広場でちょっと休憩。",
+    "exit": "JR八王子駅南口（とちの木通りを南へ）",
+    "walkMinutes": 10,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "公園の散歩のみ。ミュージアムの有料展示や催しは含みません。",
+    "hours": "公園は6:00〜22:00。年中無休。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://sotonomori.jp/guide/",
+    "additionalUrls": [
+      "https://sotonomori.jp/access/",
+      "https://sotonomori.jp/map-a/"
+    ],
+    "mapQuery": "八王子中央公園 桑都の杜",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-takao-komagino",
+    "stationId": "s1131112",
+    "name": "高尾駒木野庭園",
+    "genre": "散歩",
+    "action": "旧民家から枯山水を眺めてみよう。見る位置を少しずらすと、石の重なり方はどう変わるかな。",
+    "exit": "JR・京王高尾駅北口",
+    "walkMinutes": 15,
+    "stayMinutes": 12,
+    "priceYen": 0,
+    "priceNote": "庭園も旧民家も無料。喫茶や売店での購入は別料金です。",
+    "hours": "9:00から、4〜8月は18:00、9〜10月は17:00、11〜3月は16:00まで。入館は閉園30分前まで。12/29〜1/3休園。",
+    "closedDays": [],
+    "closedRanges": [
+      {
+        "from": "2026-12-29",
+        "until": "2027-01-03"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "静か",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.takaokomaginoteien.jp/visitor-guide",
+    "additionalUrls": [
+      "https://www.takaokomaginoteien.jp/faq",
+      "https://www.takaokomaginoteien.jp/old-private-house"
+    ],
+    "mapQuery": "高尾駒木野庭園",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-chofu-tazukuri",
+    "stationId": "s2400118",
+    "name": "調布市文化会館たづくり 12階展望ロビー",
+    "genre": "散歩",
+    "action": "西側の窓から約50m下の街を見渡そう。空気が澄んでいたら、遠くに富士山を探してみて。",
+    "exit": "京王線調布駅広場口",
+    "walkMinutes": 4,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "展望ロビーは無料開放。",
+    "hours": "会館は8:30〜22:00。原則第4月曜とその翌日が休館。年末年始は2026/12/28〜2027/1/3休館。",
+    "closedDays": [],
+    "closedWeeks": [
+      {
+        "day": 1,
+        "weeks": [
+          4
+        ]
+      }
+    ],
+    "closedRanges": [
+      {
+        "from": "2026-12-28",
+        "until": "2027-01-03"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.chofu-culture-community.org/renter/tazukuri/observatory",
+    "additionalUrls": [
+      "https://www.chofu-culture-community.org/tazukuri/access",
+      "https://www.chofu-culture-community.org/tazukuri",
+      "https://www.chofu-culture-community.org/events/archives/43352"
+    ],
+    "mapQuery": "調布市文化会館たづくり 12階展望ロビー",
+    "checkedAt": "2026-12-18",
+    "closedDates": [
+      "2027-01-26"
+    ]
+  },
+  {
+    "id": "local-shimokita-akichi",
+    "stationId": "s2400605",
+    "name": "下北線路街 空き地",
+    "genre": "散歩",
+    "action": "線路の跡をたどって、街なかの広場へ。出店のある日は、キッチンカーの色や看板も見比べてみよう。",
+    "exit": "小田急線下北沢駅東口（下北沢交番方面）",
+    "walkMinutes": 4,
+    "stayMinutes": 12,
+    "priceYen": 0,
+    "priceNote": "広場周辺を歩くコース。飲食や買い物、イベントの参加料は含みません。",
+    "hours": "空き地は平日11:00〜22:00、休日10:00〜22:00。不定休。貸切時は利用できない場合があります。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://senrogai.com/akichi/",
+    "additionalUrls": [
+      "https://senrogai.com/concept/"
+    ],
+    "mapQuery": "下北線路街 空き地",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-machida-shibahiro",
+    "stationId": "s1130611",
+    "name": "町田シバヒロ",
+    "genre": "散歩",
+    "action": "街の真ん中に広がる約5,700㎡の芝生へ。日当たりのいい場所を探してひと休みしよう。",
+    "exit": "JR横浜線町田駅（中町一丁目方面）",
+    "walkMinutes": 10,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "一般開放時の散歩や休憩は無料。イベントの参加料は別です。",
+    "hours": "一般開放日の9:00〜17:00がおすすめ。12/31・1/1休場。イベント開催時（2026/12/20など）や芝生の手入れ中は一般利用できないことがあります。",
+    "closedDays": [],
+    "closedRanges": [
+      {
+        "from": "2026-12-31",
+        "until": "2027-01-01"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://www.city.machida.tokyo.jp/kanko/miru_aso/shibahiro.html",
+    "additionalUrls": [
+      "https://machida-shibahiro.jp/wp-content/themes/matidashibahiro/pdf/20200401.pdf#page=1",
+      "https://machida-guide.or.jp/post-761/",
+      "https://www.city.machida.tokyo.jp/event/event-info/detail/01M8HPEDMATXHEEY550TSRN0GF.html"
+    ],
+    "mapQuery": "町田シバヒロ",
+    "checkedAt": "2026-12-18",
+    "closedDates": [
+      "2026-12-20"
+    ]
+  },
+  {
+    "id": "local-ofuna-west-deck",
+    "stationId": "s1130107",
+    "name": "大船駅西口の歩行者デッキ",
+    "genre": "散歩",
+    "action": "西口から木々の間に顔をのぞかせる白い大船観音を探そう。柏尾川の流れも眺めてみて。",
+    "exit": "JR大船駅西口",
+    "walkMinutes": 2,
+    "walkEstimate": true,
+    "stayMinutes": 6,
+    "priceYen": 0,
+    "priceNote": "西口からの眺めは無料。大船観音寺の境内に入る場合は有料です。",
+    "hours": "屋外の歩行者デッキ。明るいうちに、通行の妨げにならない場所から眺めてね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://www.trip-kamakura.com/kaiteki_kamakura/topics.php?id=26",
+    "additionalUrls": [
+      "https://www.city.kamakura.kanagawa.jp/of-jimusho/w-index.html",
+      "https://www.trip-kamakura.com/facility/detail.php?area=1&id=13"
+    ],
+    "mapQuery": "大船駅 西口歩行者デッキ",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-fujisawa-deck",
+    "stationId": "s1130108",
+    "name": "藤沢市役所 本庁舎9階展望デッキ",
+    "genre": "散歩",
+    "action": "屋内のベンチでひと息。眼下を走る電車を目で追ったら、遠くの相模湾を探してみよう。",
+    "exit": "JR・小田急藤沢駅北口（大船方面）",
+    "walkMinutes": 5,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "一般開放されている展望デッキの利用は無料。",
+    "hours": "土日祝日も8:30〜20:30。12/29〜1/3は利用できません。",
+    "closedDays": [],
+    "closedRanges": [
+      {
+        "from": "2026-12-29",
+        "until": "2027-01-03"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.fujisawa.kanagawa.jp/kanzai/shise/gaiyo/chosha/riyoannai/deck.html",
+    "additionalUrls": [
+      "https://www.city.fujisawa.kanagawa.jp/shisetsu/annai/shiyakusho/025.html"
+    ],
+    "mapQuery": "藤沢市役所 本庁舎",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "local-kamakura-dankazura",
+    "stationId": "s1130812",
+    "name": "若宮大路の段葛（二の鳥居付近）",
+    "genre": "散歩",
+    "action": "二の鳥居から段葛を少し歩いて振り返ろう。鶴岡八幡宮に向かって、道幅がだんだん狭くなるのに気づくかな。",
+    "exit": "JR鎌倉駅東口",
+    "walkMinutes": 3,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "若宮大路の参道を歩く範囲は無料。",
+    "hours": "屋外の参道。道幅の変化が見やすい明るい時間がおすすめ。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.trip-kamakura.com/facility/detail.php?id=181",
+    "mapQuery": "鎌倉 若宮大路 二の鳥居",
+    "checkedAt": "2026-12-18"
+  }
+]

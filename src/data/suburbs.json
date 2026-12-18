@@ -1,0 +1,270 @@
+[
+  {
+    "id": "suburb-omiya-clock",
+    "stationId": "s100403",
+    "name": "鐘塚公園",
+    "genre": "散歩",
+    "action": "ソニックシティの隣で時計塔を見上げよう。大きさの違う洋鐘を5つ見つけたら、ベンチでひと休み。",
+    "exit": "JR大宮駅西口",
+    "walkMinutes": 5,
+    "stayMinutes": 12,
+    "priceYen": 0,
+    "priceNote": "公園の散策と時計塔の見学。",
+    "hours": "屋外の公園。公園案内に開園時間の記載はありません。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "リフレッシュ",
+      "写真"
+    ],
+    "sourceUrl": "https://www.sgp.or.jp/kanezuka",
+    "mapQuery": "鐘塚公園 さいたま市大宮区桜木町",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-urawa-unako",
+    "stationId": "s1131904",
+    "name": "浦和うなこちゃんの石像",
+    "genre": "アート",
+    "action": "駅前でうなぎのマスコットを探そう。季節やイベントで替わるうちわ、今日はどんな絵柄かな。",
+    "exit": "JR浦和駅西口・コルソ前",
+    "walkMinutes": 2,
+    "walkEstimate": true,
+    "stayMinutes": 5,
+    "priceYen": 0,
+    "priceNote": "駅前の石像を通りから鑑賞。",
+    "hours": "屋外の石像。通行の妨げにならない場所から眺めてね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真"
+    ],
+    "sourceUrl": "https://visitsaitamacity.jp/features/7",
+    "additionalUrls": [
+      "https://stib.jp/saitama-aruki/area-urawasyuku.php"
+    ],
+    "mapQuery": "浦和うなこちゃん 浦和駅西口",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-kawagoe-crea",
+    "stationId": "s1132205",
+    "name": "クレアモール",
+    "genre": "散歩",
+    "action": "石畳の商店街を本川越方面へ。気になる看板をひとつ選んで、帰りは反対側のお店を眺めながら歩こう。",
+    "exit": "JR川越駅東口から商店街の入口へ",
+    "walkMinutes": 3,
+    "walkEstimate": true,
+    "stayMinutes": 18,
+    "priceYen": 0,
+    "priceNote": "商店街の散歩のみ。買い物や飲食は別途。",
+    "hours": "屋外の商店街。散歩の目安は駅寄りの区間の往復です。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.kawagoe.saitama.jp/locationlibrary/location/017.html",
+    "mapQuery": "クレアモール 川越駅東口",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-kashiwa-arcade",
+    "stationId": "s1132015",
+    "name": "柏二番街のアーケード",
+    "genre": "散歩",
+    "action": "通りをすっぽり覆う屋根の下で、ずらりと並ぶお店の看板を見比べよう。雨の日には屋根を打つ音にも耳を澄ませて。",
+    "exit": "JR柏駅東口",
+    "walkMinutes": 3,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "アーケードの散歩のみ。買い物や飲食は別途。",
+    "hours": "屋根のある商店街。駅から入口までは雨に気をつけてね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.kashiwa.lg.jp/shoko/jigyosha/promotion/sangyoshinko/nibangaishotenkai.html",
+    "mapQuery": "柏二番街商店街 柏市柏",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-matsudo-gate",
+    "stationId": "s1132009",
+    "name": "松戸中央公園の正門門柱",
+    "genre": "学び",
+    "action": "公園の入口には、かつての陸軍工兵学校の門柱が4本。れんがの積み方と、見張りに使った小屋を見てみよう。",
+    "exit": "JR松戸駅東口",
+    "walkMinutes": 7,
+    "stayMinutes": 10,
+    "priceYen": 0,
+    "priceNote": "公園前から門柱と見張り小屋の外観を見学。",
+    "hours": "屋外の文化財。れんがの模様が見える明るい時間がおすすめ。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真"
+    ],
+    "sourceUrl": "https://www.city.matsudo.chiba.jp/miryoku/kankoumiryokubunka/odekakemap/odekakemap/bunkazai-map/shishitei/si34.html",
+    "additionalUrls": [
+      "https://www.city.matsudo.chiba.jp/miryoku/kankoumiryokubunka/odekakemap/odekakemap/bunkazai-map/shishitei/si35.html"
+    ],
+    "mapQuery": "松戸中央公園 正門門柱 松戸市岩瀬",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-funabashi-kokonoe",
+    "stationId": "s1131331",
+    "name": "九重橋の太宰治レリーフ",
+    "genre": "学び",
+    "action": "海老川に架かる橋で太宰治の肖像を探そう。レリーフに刻まれた『走れメロス』の一節、覚えているかな。",
+    "exit": "JR船橋駅南口・海老川方面",
+    "walkMinutes": 8,
+    "stayMinutes": 10,
+    "priceYen": 0,
+    "priceNote": "橋に設置されたレリーフの鑑賞。",
+    "hours": "屋外の橋。歩行者や自転車の通り道を空けて見てね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.funabashi.lg.jp/funabashistyle/jp/011/p060134.html",
+    "additionalUrls": [
+      "https://www.city.funabashi.lg.jp/funabashistyle/jp/topics/p113797_d/fil/map2.pdf#page=1"
+    ],
+    "mapQuery": "九重橋 船橋市宮本1丁目 海老川",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-nishifunabashi-pine",
+    "stationId": "s1130524",
+    "name": "葛飾神社のクロマツ",
+    "genre": "散歩",
+    "action": "お参りしたら社殿を南側から眺めてみよう。二股に分かれた松の幹から、屋根を覆うように枝が伸びているよ。",
+    "exit": "JR西船橋駅北口・千葉街道を市川方面へ",
+    "walkMinutes": 8,
+    "stayMinutes": 12,
+    "priceYen": 0,
+    "priceNote": "境内でクロマツを鑑賞。",
+    "hours": "境内の樹木。枝ぶりがよく見える明るい時間がおすすめ。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "静か",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://www.city.funabashi.lg.jp/gakushu/0005/p020659.html",
+    "additionalUrls": [
+      "https://funakan.or.jp/tourism/755429/",
+      "https://www.city.funabashi.lg.jp/gakushu/0005/p008818_d/fil/hunabashisinobunnkazai.pdf#page=63"
+    ],
+    "mapQuery": "葛飾神社 船橋市西船5丁目",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-chiba-park",
+    "stationId": "s1131339",
+    "name": "千葉公園の綿打池",
+    "genre": "散歩",
+    "action": "公園に入ったら、一周600メートルの池のほとりへ。水面に映る木々を眺めながらひと息つこう。",
+    "exit": "JR千葉駅の千葉公園口または北口から公園入口へ",
+    "walkMinutes": 10,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "入園無料。貸しボートなどは別料金。",
+    "hours": "常時開園。園内は一部工事中です。迂回の案内に従ってね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-inage/chibap02acces.html",
+    "additionalUrls": [
+      "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-mihama/watautiike.html",
+      "https://www.city.chiba.jp/toshi/koenryokuchi/kanri/chuo-mihama/documents/ukairo.pdf#page=1"
+    ],
+    "mapQuery": "綿打池 千葉公園 千葉市中央区",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-maihama-deck",
+    "stationId": "s1132607",
+    "name": "舞浜駅南口デッキ",
+    "genre": "アート",
+    "action": "改札を出たら右前方を見てみよう。大きなスーツケースと帽子箱の形をした建物、見つけられるかな。",
+    "exit": "JR舞浜駅南口の改札前",
+    "walkMinutes": 1,
+    "walkEstimate": true,
+    "stayMinutes": 5,
+    "priceYen": 0,
+    "priceNote": "駅前から「ボン・ヴォヤージュ」の外観を鑑賞。入店や入園は不要。",
+    "hours": "屋外の歩道橋。混んでいるときは立ち止まらずに楽しんでね。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真"
+    ],
+    "sourceUrl": "https://www.tokyodisneyresort.jp/tdr/facility/bv",
+    "additionalUrls": [
+      "https://www.city.urayasu.lg.jp/todokede/zeikin/1034408/1040739.html"
+    ],
+    "mapQuery": "JR舞浜駅 南口",
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "suburb-makuhari-flowers",
+    "stationId": "s1132614",
+    "name": "国際大通りのフラワープロムナード",
+    "genre": "散歩",
+    "action": "約500メートルの通りに並ぶプランターは100基。幕張メッセのほうへ少し歩いて、好きな色の花を探そう。",
+    "exit": "JR海浜幕張駅南口・幕張メッセ方面",
+    "walkMinutes": 4,
+    "walkEstimate": true,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "国際大通りの歩道から花壇を鑑賞。",
+    "hours": "屋外の歩道。花苗の植え替えは年2回。季節によって花の様子が変わります。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.chiba.jp/toshi/koenryokuchi/ryokusei/midoritohana/3toshin-flowerp.html",
+    "additionalUrls": [
+      "https://www.mmk-makuhari.jp/group.html",
+      "https://www.m-messe.co.jp/docs/newcityguide/new_city_guide.pdf#page=1"
+    ],
+    "mapQuery": "国際大通り 海浜幕張駅 千葉市美浜区",
+    "checkedAt": "2026-12-18"
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "id": "hub-sapporo-akapla",
+    "stationId": "s1110315",
+    "name": "札幌市北3条広場（アカプラ）",
+    "genre": "散歩",
+    "action": "イチョウ並木の間を抜けて、正面に見える赤れんが庁舎と並木が一緒に写る場所を探そう。",
+    "exit": "JR札幌駅から札幌駅前通を南へ",
+    "walkMinutes": 5,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "広場の散策は無料。赤れんが庁舎への入館は別料金。",
+    "hours": "屋外の広場。定休日なし。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://www.sapporo.travel/night-view-guide/spot/akapla/",
+    "additionalUrls": [
+      "https://www.city.sapporo.jp/s362/32092.html",
+      "https://www.visit-hokkaido.jp/spot/detail_11185.html"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-sendai-aer",
+    "stationId": "s100411",
+    "name": "AER（アエル）展望テラス",
+    "genre": "散歩",
+    "action": "31階の東西のテラスから、海の方まで広がる平野と、山並みを背にした仙台の街を見比べよう。",
+    "exit": "JR仙台駅2階 2-8出口からAERへ",
+    "walkMinutes": 2,
+    "stayMinutes": 30,
+    "priceYen": 0,
+    "priceNote": "展望テラスは無料。",
+    "hours": "10:00〜20:00。1月1日休館。",
+    "closedDays": [],
+    "closedDates": [
+      "2027-01-01"
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "写真"
+    ],
+    "sourceUrl": "https://www.sentabi.jp/spots/35",
+    "additionalUrls": [
+      "https://www.sendai-aer.com/about"
+    ],
+    "checkedAt": "2026-12-18",
+    "mapQuery": "仙台 AER 展望テラス"
+  },
+  {
+    "id": "hub-nagoya-sky-street",
+    "stationId": "s100213",
+    "name": "JRセントラルタワーズ スカイストリート",
+    "genre": "散歩",
+    "action": "ガラス張りの通路から列車を目で追ってみよう。空気が澄んだ日には、遠くに御嶽山が見えることも。",
+    "exit": "JR名古屋駅 桜通口に向かって右のタワーズシャトルで15階へ",
+    "walkMinutes": 6,
+    "walkEstimate": true,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "通路からの見学は無料。",
+    "hours": "7:00〜24:00。1階の一般用シャトルは10:00から。朝は2階から乗れるよ。",
+    "closedDays": [],
+    "mapQuery": "JRセントラルタワーズ 15階 スカイストリート 名古屋駅",
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.towers.jp/topics/",
+    "additionalUrls": [
+      "https://www.towers.jp/navi/towers.php",
+      "https://www.walkerplus.com/trend/matome/article/1313133/"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-kyoto-skyway",
+    "stationId": "s100216",
+    "name": "京都駅ビル 空中径路",
+    "genre": "散歩",
+    "action": "高さ45mの通路を歩きながら、京都タワーがよく見える場所を探そう。大階段を上から見下ろせるよ。",
+    "exit": "JR京都駅 中央口から大階段方面へ（駅ビル10階）",
+    "walkMinutes": 8,
+    "walkEstimate": true,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "空中径路の通行は無料。",
+    "hours": "10:00〜22:00。イルミネーションは17:00〜22:00。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://www.kyoto-station-building.co.jp/service/square/",
+    "additionalUrls": [
+      "https://plus.kyoto.travel/entry/taiwa_collaboration_11",
+      "https://illumi.walkerplus.com/topics/article/1455250/"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-osaka-toki",
+    "stationId": "s1160214",
+    "name": "大阪駅 時空（とき）の広場",
+    "genre": "散歩",
+    "action": "大きな屋根の下で金時計と銀時計を探そう。ホームを見下ろして、次にどの線路に電車が来るか予想してみて。",
+    "exit": "JR大阪駅 連絡橋口から5階へ",
+    "walkMinutes": 5,
+    "walkEstimate": true,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "広場の通行・見学は無料。",
+    "hours": "8:00〜23:30。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "写真"
+    ],
+    "sourceUrl": "https://osakastationcity.com/green/toki/",
+    "additionalUrls": [
+      "https://osaka-info.jp/experience/ja/osaka/spot/544",
+      "https://media.osakastationcity.com/?p=17400"
+    ],
+    "checkedAt": "2026-12-18",
+    "mapQuery": "大阪駅 時空の広場"
+  },
+  {
+    "id": "hub-shin-osaka-facade",
+    "stationId": "s100217",
+    "name": "新大阪駅 南側のガラス壁",
+    "genre": "アート",
+    "action": "駅を出たら、少し離れてガラス張りの外壁を見上げよう。窓を区切る金属の枠は、どんな間隔で並んでいるかな。",
+    "exit": "JR新大阪駅 正面口から南側へ",
+    "walkMinutes": 5,
+    "walkEstimate": true,
+    "stayMinutes": 10,
+    "priceYen": 0,
+    "priceNote": "歩道からの外観見学は無料。",
+    "hours": "屋外の歩道から見学。車道や駐車場には入らないでね。",
+    "closedDays": [],
+    "mapQuery": "JR新大阪駅 正面口",
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真"
+    ],
+    "sourceUrl": "https://www.city.osaka.lg.jp/toshiseibi/page/0000647327.html",
+    "additionalUrls": [
+      "https://eki.jr-odekake.net/barrierfree?id=0610155"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-tennoji-tenshiba",
+    "stationId": "s1160719",
+    "name": "天王寺公園 てんしば",
+    "genre": "散歩",
+    "action": "芝生広場をぐるりと歩こう。木々に囲まれた広場で、少し足を止めて空を眺めてみて。",
+    "exit": "JR天王寺駅 公園口から地下道21番出口へ",
+    "walkMinutes": 5,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "広場の散策は無料。一部の施設は有料。",
+    "hours": "7:00〜22:00。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "リフレッシュ"
+    ],
+    "sourceUrl": "https://osaka-info.jp/spot/tennoji-park-entrance-area-ten-shiba/",
+    "additionalUrls": [
+      "https://www.tennoji-park.jp/access",
+      "https://www.tennoji-park.jp/uploads/doc/2518e57f-0a41-43e4-a454-2acdddab43bb.pdf#page=1"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-sannomiya-city-hall",
+    "stationId": "s1160313",
+    "name": "神戸市役所 1号館24階展望ロビー",
+    "genre": "散歩",
+    "action": "港の方を眺めたら、今度は六甲山の方へ。海と山の間に街がどんなふうに広がっているか見てみよう。",
+    "exit": "JR三ノ宮駅から南へ（市役所東側の一部で迂回あり）",
+    "walkMinutes": 6,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "展望ロビーの利用は無料。",
+    "hours": "平日9:00〜22:00、土日祝10:00〜22:00。12月29日〜1月3日と設備点検日は休館。",
+    "closedDays": [],
+    "closedDates": [
+      "2026-12-20"
+    ],
+    "closedRanges": [
+      {
+        "from": "2026-12-29",
+        "until": "2027-01-03"
+      }
+    ],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "雨の日",
+      "写真"
+    ],
+    "sourceUrl": "https://www.city.kobe.lg.jp/a28956/shise/about/building/index.html",
+    "additionalUrls": [
+      "https://faq.city.kobe.lg.jp/faq/show/1241?site_domain=default",
+      "https://www.feel-kobe.jp/app/wp-content/uploads/%E3%80%90%E6%95%99%E8%82%B2%E6%97%85%E8%A1%8C%E3%80%91KOBE-TRIP-MAP-0529.pdf#page=6"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-hiroshima-enko",
+    "stationId": "s100312",
+    "name": "猿猴橋（えんこうばし）",
+    "genre": "学び",
+    "action": "被爆後、避難路になった橋を渡ってみよう。大正時代の姿に復元された欄干に、桃を持つ猿がいるよ。",
+    "exit": "JR広島駅 南口",
+    "walkMinutes": 5,
+    "stayMinutes": 15,
+    "priceYen": 0,
+    "priceNote": "橋の通行・見学は無料。",
+    "hours": "屋外の橋。通行の妨げにならない場所から眺めよう。",
+    "closedDays": [],
+    "mapQuery": "広島市 猿猴橋",
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "写真"
+    ],
+    "sourceUrl": "https://dive-hiroshima.com/explore/4424/",
+    "additionalUrls": [
+      "https://www.city.hiroshima.lg.jp/living/doro-kotsu-kasen/1021384/1026408/1018914.html",
+      "https://www.city.hiroshima.lg.jp/tourism-culture/history/1003068/1027532/1029928/1029934.html"
+    ],
+    "checkedAt": "2026-12-18"
+  },
+  {
+    "id": "hub-hakata-tsubame",
+    "stationId": "s100319",
+    "name": "JR博多シティ つばめの杜ひろば",
+    "genre": "散歩",
+    "action": "屋上の鉄道神社で鳥居をくぐったら、列車展望スペースへ。博多駅に入ってくる列車を上から眺めよう。",
+    "exit": "JR博多駅 博多口側の駅ビルから屋上へ",
+    "walkMinutes": 7,
+    "walkEstimate": true,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "屋上庭園は入場無料。",
+    "hours": "10:00〜22:00。JR博多シティの休業日と荒天時は要確認。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "のんびり",
+      "写真"
+    ],
+    "sourceUrl": "https://www.jrhakatacity.com/floor/floorguide/index_area-area1_floor-rf.html",
+    "additionalUrls": [
+      "https://www.jrhakatacity.com/kids/detail/index_cd-000033.html",
+      "https://yokanavi.com/features/274269",
+      "https://www.jrhakatacity.com/assets-static/pdf/communicationspace/cs_userguide.pdf#page=8"
+    ],
+    "checkedAt": "2026-12-18"
+  }
+]

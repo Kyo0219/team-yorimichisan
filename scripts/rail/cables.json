@@ -1,0 +1,20 @@
+[
+  {"name": "鞍馬山鋼索鉄道", "kana": "くらまやまこうさくてつどう", "operator": "鞍馬寺", "pref": 26, "stops": [["005650", "山門", "さんもん"], ["005641", "多宝塔", "たほうとう"]], "sourceUrl": "https://www.kuramadera.or.jp/access.html"},
+  {"name": "十国峠パノラマケーブルカー", "kana": "じゅっこくとうげぱのらまけーぶるかー", "operator": "十国峠", "pref": 22, "stops": [["005594", "十国峠山麓", "じゅっこくとうげさんろく"], ["005595", "十国峠山頂", "じゅっこくとうげさんちょう"]], "sourceUrl": "https://www.jukkoku-cable.jp/guide/index.html"},
+  {"name": "叡山ケーブル", "kana": "えいざんけーぶる", "operator": "京福電気鉄道", "pref": 26, "stops": [["005778", "ケーブル八瀬", "けーぶるやせ"], ["005788", "ケーブル比叡", "けーぶるひえい"]], "sourceUrl": "https://www.keifuku.co.jp/cms/eizan_timetable/"},
+  {"name": "御岳山ケーブルカー", "kana": "みたけとざんてつどう", "operator": "御岳登山鉄道", "pref": 13, "stops": [["003099", "滝本", "たきもと"], ["003114", "御岳山", "みたけさん"]], "sourceUrl": "https://www.mitaketozan.co.jp/timetable.html"},
+  {"name": "高尾山ケーブルカー", "kana": "たかおさんけーぶるかー", "operator": "高尾登山電鉄", "pref": 13, "stops": [["004083", "清滝", "きよたき"], ["004084", "高尾山", "たかおさん"]], "sourceUrl": "https://www.takaotozan.co.jp/sp/cable/"},
+  {"name": "八栗ケーブル", "kana": "やくりけーぶる", "operator": "四国ケーブル", "pref": 37, "stops": [["008153", "八栗登山口", "やくりとざんぐち"], ["008147", "八栗山上", "やくりさんじょう"]], "sourceUrl": "https://www.shikoku-cable.co.jp/yakuri/access/"},
+  {"name": "摩耶ケーブル", "kana": "まやけーぶる", "operator": "こうべ未来都市機構", "pref": 28, "stops": [["006971", "摩耶ケーブル", "まやけーぶる"], ["006940", "虹の駅", "にじのえき"]], "sourceUrl": "https://koberope.jp/maya/price"},
+  {"name": "大山ケーブルカー", "kana": "おおやまけーぶるかー", "operator": "大山観光電鉄", "pref": 14, "stops": [["004749", "大山ケーブル", "おおやまけーぶる"], ["004743", "大山寺", "おおやまでら"], ["004732", "阿夫利神社", "あふりじんじゃ"]], "sourceUrl": "https://www.ooyama-cable.co.jp/timetable/"},
+  {"name": "天橋立ケーブルカー", "kana": "あまのはしだてけーぶるかー", "operator": "丹後海陸交通", "pref": 26, "stops": [["004277", "府中", "ふちゅう"], ["004272", "傘松", "かさまつ"]], "sourceUrl": "https://www.tankai.jp/trip/cable/"},
+  {"name": "筑波山ケーブルカー", "kana": "つくばさんけーぶるかー", "operator": "筑波観光鉄道", "pref": 8, "stops": [["002531", "宮脇", "みやわき"], ["002515", "筑波山頂", "つくばさんちょう"]], "sourceUrl": "https://mt-tsukuba.com/cablecar-timetable/"},
+  {"name": "箱根登山ケーブルカー", "kana": "はこねとざんけーぶるかー", "operator": "小田急箱根", "pref": 14, "stops": [["9933911", "強羅", "ごうら"], ["005237", "公園下", "こうえんしも"], ["005240", "公園上", "こうえんかみ"], ["005242", "中強羅", "なかごうら"], ["005245", "上強羅", "かみごうら"], ["005247", "早雲山", "そううんざん"]], "sourceUrl": "https://www.hakonenavi.jp/assets/file/rosen_202511.pdf"},
+  {"name": "皿倉山ケーブルカー", "kana": "さらくらやまけーぶるかー", "operator": "皿倉登山鉄道", "pref": 40, "stops": [["008716", "山麓", "さんろく"], ["008746", "山上", "さんじょう"]], "sourceUrl": "https://www.sarakurayama-cablecar.co.jp/timetable/"},
+  {"name": "坂本ケーブル", "kana": "さかもとけーぶる", "operator": "比叡山鉄道", "pref": 25, "stops": [["005767", "ケーブル坂本", "けーぶるさかもと"], ["005773", "ほうらい丘", "ほうらいおか"], ["005775", "もたて山", "もたてやま"], ["005780", "ケーブル延暦寺", "けーぶるえんりゃくじ"]], "sourceUrl": "https://sakamoto-cable.jp/sakamoto/wp-content/uploads/2026/05/pamphlet_jp.pdf#page=2"},
+  {"name": "立山ケーブルカー", "kana": "たてやまけーぶるかー", "operator": "立山黒部貫光", "pref": 16, "stops": [["9940914", "立山", "たてやま"], ["002084", "美女平", "びじょだいら"]], "sourceUrl": "https://alpen-route.com/facilities/station/station01.html"},
+  {"name": "黒部ケーブルカー", "kana": "くろべけーぶるかー", "operator": "立山黒部貫光", "pref": 16, "stops": [["002108", "黒部湖", "くろべこ"], ["002107", "黒部平", "くろべだいら"]], "sourceUrl": "https://alpen-route.com/facilities/station/station07.html"},
+  {"name": "六甲ケーブル", "kana": "ろっこうけーぶる", "operator": "神戸六甲鉄道", "pref": 28, "stops": [["006890", "六甲ケーブル下", "ろっこうけーぶるした"], ["006827", "六甲山上", "ろっこうさんじょう"]], "sourceUrl": "https://www.rokkocable.com/"},
+  {"name": "別府ラクテンチケーブル線", "kana": "べっぷらくてんちけーぶるせん", "operator": "ラクテンチ", "pref": 44, "stops": [["009432", "雲泉寺", "うんせんじ"], ["009433", "乙原", "おとばる"]], "sourceUrl": "https://rakutenchi.jp/access/"},
+  {"name": "青函トンネル竜飛斜坑線", "kana": "せいかんとんねるたっぴしゃこうせん", "operator": "青函トンネル記念館", "pref": 2, "stops": [["000483", "青函トンネル記念館", "せいかんとんねるきねんかん"], ["000482", "体験坑道", "たいけんこうどう"]], "sourceUrl": "https://seikan-tunnel-museum.jp/"}
+]

@@ -1,0 +1,102 @@
+/* 定期券の経路選択 */
+.route-tabs {
+  display: grid; grid-template-columns: 1fr 1fr; margin: 18px 0 12px;
+  padding: 4px; border-radius: 12px; background: var(--soft);
+}
+.route-tabs button {
+  font-weight: 600; font-size: 14px; color: var(--green); min-height: 42px; border-radius: 9px;
+}
+.route-tabs [aria-pressed=true] { background: var(--white); box-shadow: 0 1px 5px #1b472521; }
+.journey-inputs {
+  display: grid; gap: 13px; margin-top: 16px; position: relative; padding-right: 50px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.swap-fields {
+  border: 1px solid #c3d1c7; right: 0; top: 50%; transform: translateY(-50%); position: absolute;
+}
+.station-control {
+  display: grid; align-items: center; grid-template-columns: auto minmax(0, 1fr) auto;
+  background: white; padding-left: 12px; border: 1px solid #b7cabc; border-radius: 11px;
+}
+.station-control label { color: var(--green); font-size: 13px; font-weight: 600; }
+.station-control input {
+  font-size: 16px; line-height: 1.5; padding: 12px 10px;
+  width: 100%; border: 0; border-radius: 11px; background: transparent;
+}
+.station-control input::placeholder { color: #6c746e; }
+.station-control:focus-within { outline: 2px solid #3989a7; outline-offset: 1px; }
+.station-control input:focus-visible { outline: none; }
+.clear-station { display: grid; place-items: center; width: 36px; height: 44px; color: var(--muted); }
+.station-picked { display: block; margin: 3px 0 0 6px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.station-hits {
+  background: white; margin-top: 5px; border: 1px solid var(--line); border-radius: 10px;
+  max-height: min(220px, 34dvh); overflow: auto; overscroll-behavior: contain;
+}
+.station-hits p { padding: 9px 12px; }
+.station-hits button {
+  width: 100%; min-height: 44px; text-align: left; padding: 7px 12px;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.station-hits button + button { border-top: 1px solid #ebeee8; }
+.station-hits button:disabled { background: #f2f1ed; color: var(--muted); }
+.station-hits b { font-size: 14px; font-weight: 600; }
+.station-hits small, .journey-leg small { color: var(--muted); font-size: 12px; }
+.station-hits button:is(:hover, [aria-selected=true]):enabled { background: var(--soft); }
+.journey-search form { display: flex; flex-direction: column; align-items: stretch; }
+.dialog .via-button { align-self: flex-start; margin-top: 3px; }
+.ticket-toggle { font-size: 13px; min-height: 38px; margin: 0 0 10px; }
+.journey-search .error { margin-bottom: 12px; }
+.journey-result-header { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-right: 38px; margin: 18px 0 4px; }
+.journey-result-header button { min-height: 40px; margin-left: auto; }
+.journey-results h3 { margin: 0; scroll-margin-top: 21px; color: var(--green); font-size: 17px; }
+.journey-results h3:focus { outline: none; }
+.journey-option { border-radius: 14px; border: 1px solid #c9d5ca; background: #fff; margin-top: 12px; }
+.journey-option[data-selected=true] { background: #f1f7ee; box-shadow: inset 0 0 0 1px var(--green); border-color: var(--green); }
+.pick-journey { display: block; width: 100%; padding: 14px 18px 0; text-align: left; }
+.journey-meta { display: flex; align-items: center; gap: 9px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+.journey-meta b { font-size: 15px; color: var(--green); }
+.radio-check {
+  border: 1px solid #8ca494; color: white; border-radius: 50%; width: 19px; height: 19px;
+  display: inline-grid; place-items: center;
+}
+.pick-journey[aria-pressed=true] .radio-check { background: var(--green); border-color: var(--green); }
+.premium-tag { color: var(--rust); font-size: 12px; }
+.leg-list { display: grid; gap: 0; margin-top: 10px; }
+.journey-leg { display: grid; position: relative; padding-left: 25px; line-height: 1.6; }
+.journey-service { display: flex; align-items: flex-start; gap: 9px; font-size: 14px; font-weight: 600; }
+.journey-service .line-dot { position: absolute; top: 6px; left: 5px; }
+.journey-leg:not(:last-child)::after {
+  content: ""; position: absolute; top: 22px; bottom: 0; left: 9px; border-left: 1px dashed #a7b8ac;
+}
+.change-point {
+  display: inline-flex; align-items: center; justify-self: start; gap: 6px;
+  margin: 6px 0; color: var(--green); background: var(--soft); padding: 4px 8px; font-size: 12px; border-radius: 6px;
+}
+.change-point svg { width: 14px; height: 14px; }
+.journey-option .route-preview { margin: 0; padding: 0 18px 6px 43px; }
+.journey-option .route-preview summary { padding: 8px 0; }
+.journey-option .route-preview[open] { padding-bottom: 12px; }
+.saved-journey { font-size: 12px; color: var(--green); padding: 2px 6px; background: var(--soft); border-radius: 5px; }
+.transfer-note { color: var(--green); display: flex; gap: 4px 14px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.transfer-note a { min-height: 32px; display: inline-flex; align-items: center; text-decoration: underline; }
+.journey-confirm {
+  position: sticky; bottom: -1px; z-index: 1; text-align: center; border-top: 1px solid var(--line);
+  padding: 8px 0 12px; background: var(--white); margin-top: 14px;
+}
+.journey-confirm > span { display: block; font-size: 13px; margin-bottom: 6px; color: var(--green); }
+.journey-confirm > span b { margin-left: 9px; font-weight: 600; }
+.journey-option { scroll-margin-bottom: 116px; }
+.journey-note { margin-top: 12px; }
+.explore-legs { padding: 6px 0; font-size: 13px; }
+.explore-legs summary { cursor: pointer; color: var(--green); }
+.rail-transfer { color: var(--green); background: var(--soft); font-size: 11px; padding: 1px 6px; border-radius: 4px; }
+@media (max-width: 600px) {
+  .journey-inputs { gap: 10px; padding-right: 44px; }
+  .station-control { padding-left: 8px; }
+  .station-control input { padding: 11px 7px; }
+  .swap-fields { width: 38px; height: 38px; }
+  .pick-journey { padding: 11px 12px 0; }
+  .journey-option .route-preview { padding: 0 12px 4px 37px; }
+  .journey-confirm { padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+  .journey-confirm .button { min-height: 46px; }
+}

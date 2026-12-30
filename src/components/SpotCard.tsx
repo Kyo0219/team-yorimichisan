@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Bookmark, BookOpen, Clock3, CloudRain, Coffee, Footprints, Landmark, MapPin, MapPinned, Palette, Sun, Trees, Wallet } from 'lucide-react'
 import { photoFor, photoPath } from '../data'
 import { closed } from '../lib/calendar'
@@ -34,6 +35,7 @@ const illustrations: Record<string, number> = {
 }
 
 export function SpotPhoto({ spot, caption = false }: { spot: Spot; caption?: boolean }) {
+  const [failed, setFailed] = useState(false)
   const photo = photoFor(spot)
   if (spot.walkMinutes === null && !photo) {
     const station = stationMap.get(spot.stationId)!
@@ -61,7 +63,8 @@ export function SpotPhoto({ spot, caption = false }: { spot: Spot; caption?: boo
       </span>
     )
   }
-  if (!photo) {
+  if (!photo || failed) {
+    // 外部URL写真が読めないときも、壊れた画像アイコンではなく駅のしおりで表示する。
     return (
       <span className="spot-photo station-print" aria-hidden="true">
         <span className="print-station"><MapPin />{stationName(spot.stationId)}<small>駅のしおり</small></span>
@@ -70,9 +73,9 @@ export function SpotPhoto({ spot, caption = false }: { spot: Spot; caption?: boo
   }
   return (
     <span className="spot-photo">
-      <img src={photoPath(photo.file)} alt={photo.title} loading="lazy" width="960" height="640" />
+      <img src={photoPath(photo)} alt={photo.title} loading="lazy" decoding="async" width="960" height="640" onError={() => setFailed(true)} />
       {(caption || generic) &&
-        <span className="caption">{generic ? (photo.file.startsWith('view-') ? '駅の風景' : '駅周辺の風景') : photo.title}</span>}
+        <span className="caption">{generic ? (photo.file?.startsWith('view-') ? '駅の風景' : '駅周辺の風景') : photo.title}</span>}
     </span>
   )
 }
@@ -121,7 +124,7 @@ export function SpotCard({ spot }: { spot: Spot }) {
               spot.discount && <span className="student">学割あり</span>}
           </span>
           <strong className="spot-name">{spot.name}</strong>
-          <SpotFacts spot={spot} />
+          <SpotFacts spot={spot} walk />
           <span className="sr-only">詳細を見る</span>
         </span>
       </button>

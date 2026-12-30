@@ -1,0 +1,332 @@
+[
+  {
+    "stationId": "s1110101",
+    "spotId": "hakodate-kanemori",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Kanemori_Red_Brick_Warehouse_20140807.jpg/960px-Kanemori_Red_Brick_Warehouse_20140807.jpg",
+    "title": "金森赤レンガ倉庫",
+    "author": "Suicasmo",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_20140807.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Kanemori_Red_Brick_Warehouse_20140807.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1110348",
+    "spotId": "asahikawa-kitasaito",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Asahikawa_Kitasaito_Garden.jpg/960px-Asahikawa_Kitasaito_Garden.jpg",
+    "title": "あさひかわ北彩都ガーデン",
+    "author": "Ga2by",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asahikawa_Kitasaito_Garden.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「Asahikawa_Kitasaito_Garden.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1120120",
+    "spotId": "aomori-warasse",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Nebuta_Museum_Wa_Rasse_20200621.jpg/960px-Nebuta_Museum_Wa_Rasse_20200621.jpg",
+    "title": "ねぶたの家 ワ・ラッセ",
+    "author": "掬茶",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nebuta_Museum_Wa_Rasse_20200621.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Nebuta_Museum_Wa_Rasse_20200621.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100418",
+    "spotId": "morioka-akarengakan",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg/960px-171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+    "title": "岩手銀行赤レンガ館",
+    "author": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「171103_Former_Morioka_Bank_Head_Office_Morioka_Iwate_pref_Japan01bs5.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1120228",
+    "spotId": "akita-senshu-park",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Osumi-Yagura_of_Kubota-Castle_20160424.jpg/960px-Osumi-Yagura_of_Kubota-Castle_20160424.jpg",
+    "title": "千秋公園の御隅櫓",
+    "author": "掬茶",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osumi-Yagura_of_Kubota-Castle_20160424.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Osumi-Yagura_of_Kubota-Castle_20160424.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1140901",
+    "spotId": "matsumoto-castle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Matsumoto_Castle_2024.jpg/960px-Matsumoto_Castle_2024.jpg",
+    "title": "松本城",
+    "author": "Milion Base",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_2024.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Matsumoto_Castle_2024.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100913",
+    "spotId": "kanazawa-omicho",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Omicho_covered_market_western_entrance%2C_Kanazawa%2C_2016.jpg/960px-Omicho_covered_market_western_entrance%2C_Kanazawa%2C_2016.jpg",
+    "title": "近江町市場の西口",
+    "author": "DimiTalen",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omicho_covered_market_western_entrance,_Kanazawa,_2016.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Omicho_covered_market_western_entrance,_Kanazawa,_2016.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100911",
+    "spotId": "toyama-kansui-park",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92%EF%BC%88%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2952.jpg/960px-%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92%EF%BC%88%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2952.jpg",
+    "title": "富岩運河環水公園と立山連峰",
+    "author": "くろふね",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92%EF%BC%88%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2952.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「%E5%AF%8C%E5%B2%A9%E9%81%8B%E6%B2%B3%E7%92%B0%E6%B0%B4%E5%85%AC%E5%9C%92%EF%BC%88%E7%AB%8B%E5%B1%B1%E9%80%A3%E5%B3%B0%EF%BC%8920250215-IMG_2952.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100512",
+    "spotId": "niigata-toki-messe",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/TOKI_MESSE.jpg/960px-TOKI_MESSE.jpg",
+    "title": "朱鷺メッセ",
+    "author": "HIRO",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOKI_MESSE.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+    "note": "Wikimedia Commons「TOKI_MESSE.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100208",
+    "spotId": "shizuoka-sumpu-park",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Sunpu_Castle_Park_201015g.jpg/960px-Sunpu_Castle_Park_201015g.jpg",
+    "title": "駿府城公園の紅葉山庭園",
+    "author": "江戸村のとくぞう",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunpu_Castle_Park_201015g.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Sunpu_Castle_Park_201015g.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1160704",
+    "spotId": "nara-kofukuji",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kofuku-ji%2C_gaikan-2.jpg/960px-Kofuku-ji%2C_gaikan-2.jpg",
+    "title": "興福寺の東金堂と五重塔",
+    "author": "Saigen Jiro",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kofuku-ji,_gaikan-2.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Kofuku-ji,_gaikan-2.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100304",
+    "spotId": "himeji-castle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Himeji_Castle_20211125_02.jpg/960px-Himeji_Castle_20211125_02.jpg",
+    "title": "姫路城",
+    "author": "先従隗始",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_20211125_02.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Himeji_Castle_20211125_02.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100306",
+    "spotId": "okayama-castle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Okayama_Castle_02.jpg/960px-Okayama_Castle_02.jpg",
+    "title": "岡山城",
+    "author": "Reggaeman",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okayama_Castle_02.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Okayama_Castle_02.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1180201",
+    "spotId": "takamatsu-tamamo-park",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Takamatsu_castle23.jpg/960px-Takamatsu_castle23.jpg",
+    "title": "玉藻公園の月見櫓",
+    "author": "ブレイズマン",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takamatsu_castle23.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+    "note": "Wikimedia Commons「Takamatsu_castle23.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1180134",
+    "spotId": "kochi-harimaya-bridge",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E3%81%AF%E3%82%8A%E3%81%BE%E3%82%84%E6%A9%8B.jpg/960px-%E3%81%AF%E3%82%8A%E3%82%84%E6%A9%8B.jpg",
+    "title": "はりまや橋",
+    "author": "9591sirai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%81%AF%E3%82%8A%E3%81%BE%E3%82%84%E6%A9%8B.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「%E3%81%AF%E3%82%8A%E3%81%BE%E3%82%84%E6%A9%8B.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100318",
+    "spotId": "kokura-castle",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Kokura_castle_from_the_Japanese_garden.jpg",
+    "title": "小倉城",
+    "author": "Ian Ruxton",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kokura_castle_from_the_Japanese_garden.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Kokura_castle_from_the_Japanese_garden.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s101007",
+    "spotId": "kumamoto-castle",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kumamoto_Castle_15n4272.jpg/960px-Kumamoto_Castle_15n4272.jpg",
+    "title": "熊本城",
+    "author": "663highland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_15n4272.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Kumamoto_Castle_15n4272.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s101205",
+    "spotId": "nagasaki-dejima",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Dejima_and_trams_of_Nagasaki.jpg/960px-Dejima_and_trams_of_Nagasaki.jpg",
+    "title": "出島と路面電車",
+    "author": "Houjyou-Minori",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dejima_and_trams_of_Nagasaki.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Dejima_and_trams_of_Nagasaki.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100204",
+    "spotId": "odawara-castle",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/960px-Odawara-jo.jpg",
+    "title": "小田原城",
+    "author": "Akonnchiroll",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odawara-jo.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「Odawara-jo.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1131131",
+    "spotId": "kofu-maizuru-park",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kohu-jo.jpg",
+    "title": "舞鶴城公園（甲府城跡）",
+    "author": "Ans~jawiki",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kohu-jo.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Wikimedia Commons「Kohu-jo.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1110101",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/JRH_Hakodate-STA.jpg/960px-JRH_Hakodate-STA.jpg",
+    "title": "函館駅",
+    "author": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRH_Hakodate-STA.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「JRH_Hakodate-STA.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1120120",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Aomori_Station_Higashiguchi.jpg/960px-Aomori_Station_Higashiguchi.jpg",
+    "title": "青森駅",
+    "author": "Tachiwaki.john.River",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aomori_Station_Higashiguchi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Aomori_Station_Higashiguchi.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1120228",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Akita_Station_west_exit_20200823c.jpg/960px-Akita_Station_west_exit_20200823c.jpg",
+    "title": "秋田駅",
+    "author": "掬茶",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akita_Station_west_exit_20200823c.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Akita_Station_west_exit_20200823c.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1140901",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%E6%9D%BE%E6%9C%AC%E9%A7%85_%E9%A7%85%E8%88%8E%EF%BC%88%E6%9D%B1%E5%8F%A3%29.jpg/960px-%E6%9D%BE%E6%9C%AC%E9%A7%85_%E9%A7%85%E8%88%8E%EF%BC%88%E6%9D%B1%E5%8F%A3%29.jpg",
+    "title": "松本駅",
+    "author": "ShutetsuTrain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E6%9C%AC%E9%A7%85_%E9%A7%85%E8%88%8E%EF%BC%88%E6%9D%B1%E5%8F%A3%29.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「%E6%9D%BE%E6%9C%AC%E9%A7%85_%E9%A7%85%E8%88%8E%EF%BC%88%E6%9D%B1%E5%8F%A3%29.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100911",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Toyama_station_2019-08-12%281%29_sa.jpg/960px-Toyama_station_2019-08-12%281%29_sa.jpg",
+    "title": "富山駅",
+    "author": "Araisyohei",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyama_station_2019-08-12(1)_sa.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Toyama_station_2019-08-12(1)_sa.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s100208",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Shizuoka_Station_201016a.jpg/960px-Shizuoka_Station_201016a.jpg",
+    "title": "静岡駅",
+    "author": "江戸村のとくぞう",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shizuoka_Station_201016a.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Shizuoka_Station_201016a.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1180201",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Takamatsu_Station_%28Kagawa%29_20240327.jpg/960px-Takamatsu_Station_%28Kagawa%29_20240327.jpg",
+    "title": "高松駅",
+    "author": "Shogo1999",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takamatsu_Station_(Kagawa)_20240327.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Takamatsu_Station_(Kagawa)_20240327.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1180134",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kochi-STA.jpg/960px-Kochi-STA.jpg",
+    "title": "高知駅",
+    "author": "MaedaAkihiko",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kochi-STA.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Kochi-STA.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s101007",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kumamoto-station-032021.jpg/960px-Kumamoto-station-032021.jpg",
+    "title": "熊本駅",
+    "author": "Jdjuice",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumamoto-station-032021.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Kumamoto-station-032021.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s101205",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Nagasaki_Station_20200407_03.jpg/960px-Nagasaki_Station_20200407_03.jpg",
+    "title": "長崎駅",
+    "author": "Houjyou-Minori",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagasaki_Station_20200407_03.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Nagasaki_Station_20200407_03.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "s1131131",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E7%94%B2%E5%BA%9C%E9%A7%85_%E9%A7%85%E8%88%8E_%EF%BC%882026%E5%B9%B411%E6%9C%887%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg/960px-%E7%94%B2%E5%BA%9C%E9%A7%85_%E9%A7%85%E8%88%8E_%EF%BC%882026%E5%B9%B411%E6%9C%887%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg",
+    "title": "甲府駅",
+    "author": "ShutetsuTrain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%94%B2%E5%BA%9C%E9%A7%85_%E9%A7%85%E8%88%8E_%EF%BC%882026%E5%B9%B411%E6%9C%887%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Wikimedia Commons「%E7%94%B2%E5%BA%9C%E9%A7%85_%E9%A7%85%E8%88%8E_%EF%BC%882026%E5%B9%B411%E6%9C%887%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg」。外部画像URL（幅960pxサムネイル）を表示。画面によっては写真の一部を表示。"
+  }
+]

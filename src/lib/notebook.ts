@@ -15,10 +15,13 @@ export function parseBook(value: string | null): Notebook {
     typeof v?.stationId === 'string' && typeof v.spotId === 'string'
     && typeof v.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v.date)
   ) : []
+  const recent: string[] = Array.isArray(saved?.recent)
+    ? [...new Set(saved.recent.filter(id => typeof id === 'string'))].slice(0, 8) : []
   return {
     route: route && routeStations(route).length && typeof route.sample === 'boolean' ? route : null,
     favorites: [...new Set(favorites)],
     visits: [...new Map(visits.map(v => [v.spotId, v])).values()],
+    ...(recent.length ? { recent } : {}),
   }
 }
 
@@ -31,4 +34,9 @@ export function progress(visits: Visit[], section: Station[]) {
   const count = section.filter(station => visited.has(station.id)).length
   const percent = section.length ? Math.round(count / section.length * 100) : 0
   return { visited, count, percent }
+}
+
+// 最近見たスポットは新しい順に最大8件。同じスポットは先頭へ移すだけにする。
+export function addRecent(recent: string[] | undefined, id: string) {
+  return [id, ...(recent ?? []).filter(key => key !== id)].slice(0, 8)
 }

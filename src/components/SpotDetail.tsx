@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { ArrowRight, CalendarDays, Clock3, ExternalLink, Footprints, GraduationCap, MapPin, MapPinned, Stamp as StampIcon, Undo2, Wallet } from 'lucide-react'
+import { ArrowRight, CalendarDays, Clock3, ExternalLink, Footprints, GraduationCap, MapPin, MapPinned, Share2, Stamp as StampIcon, Undo2, Wallet } from 'lucide-react'
 import { closed } from '../lib/calendar'
 import { stationLabel, stationName } from '../lib/route'
 import { nearQuery } from '../lib/guide'
 import { priceText, totalMinutes } from '../lib/roulette'
-import { isUnconfirmedInfo } from '../lib/display'
+import { isUnconfirmedInfo, spotShareText } from '../lib/display'
 import type { MapSpot, ReviewedSpot, Spot } from '../types'
 import { useTrip } from '../useTrip'
 import { Dialog, External } from './Dialog'
@@ -91,10 +91,27 @@ function ReviewedInfo({ spot, date }: { spot: ReviewedSpot; date: string }) {
 export function SpotDetail({ spot }: { spot: Spot }) {
   const { show, date, book, visit, unvisit, stats, navigate, section } = useTrip()
   const [stamped, setStamped] = useState(false)
+  const [shareMessage, setShareMessage] = useState('')
   const [first, setFirst] = useState(false)
   const outside = !section.some(s => s.id === spot.stationId)
   const photo = photoFor(spot)
   const record = book.visits.find(v => v.spotId === spot.id)
+
+  async function share() {
+    const text = spotShareText(spot, stationLabel(spot.stationId))
+    const url = location.href.split(/[?#]/)[0]
+    try {
+      if (navigator.share) await navigator.share({ title: spot.name, text, url })
+      else {
+        await navigator.clipboard.writeText(`${text}\n${url}`)
+        setShareMessage('紹介文をコピーしました。')
+      }
+    } catch (error) {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) {
+        setShareMessage('コピーできませんでした。地図や公式情報のリンクをご利用ください。')
+      }
+    }
+  }
 
   function mark() {
     setFirst(!stats.visited.has(spot.stationId))
@@ -129,6 +146,10 @@ export function SpotDetail({ spot }: { spot: Spot }) {
         <h2>{spot.name}</h2>
         <p className="action-copy">{spot.action}</p>
         {spot.walkMinutes === null ? <MapInfo spot={spot} /> : <ReviewedInfo spot={spot} date={date} />}
+        <div className="share-row">
+          <button className="text-button" onClick={share}><Share2 />このスポットを共有</button>
+          <span role="status">{shareMessage}</span>
+        </div>
         {photo && <details className="photo-source">
           <summary>写真と出典</summary>
           <p><External href={photo.sourceUrl}>{photo.title}</External> ／ {photo.author} ／ <External href={photo.licenseUrl}>{photo.license}</External></p>

@@ -16,6 +16,7 @@ import student from './student.json' with { type: 'json' }
 import suburbs from './suburbs.json' with { type: 'json' }
 import tamaKanagawa from './tama-kanagawa.json' with { type: 'json' }
 import cityHubs from './city-hubs.json' with { type: 'json' }
+import cityExpansion from './city-expansion.json' with { type: 'json' }
 import photos from './photos.json' with { type: 'json' }
 import photosJr from './photos-jr.json' with { type: 'json' }
 import photosConnections from './photos-connections.json' with { type: 'json' }
@@ -24,16 +25,20 @@ import photosTown from './photos-town.json' with { type: 'json' }
 import photosHubs from './photos-hubs.json' with { type: 'json' }
 import photosRail from './photos-rail.json' with { type: 'json' }
 import photosScene from './photos-scene.json' with { type: 'json' }
+import photosRemote from './photos-remote.json' with { type: 'json' }
 import type { ReviewedSpot, Spot } from '../types'
 
 // 路線をまたいで使うスポットも、同じ駅 ID で一度だけ登録します。
 export const spots = [
   ...west, ...east, ...tozai, ...yamanoteEast, ...yamanoteWest, ...chuo,
   ...jrConnections, ...ginza, ...marunouchi, ...hanzomon, ...hibiya,
-  ...fukutoshin, ...metroCentral, ...toyoko, ...student, ...suburbs, ...tamaKanagawa, ...cityHubs,
+  ...fukutoshin, ...metroCentral, ...toyoko, ...student, ...suburbs, ...tamaKanagawa, ...cityHubs, ...cityExpansion,
 ] as ReviewedSpot[]
+// 写真は public/photos のローカル画像（file）か、出典・ライセンスを確認した外部画像URL（imageUrl）のどちらか。
+// 外部URLは、バイナリをpushできない経路でも写真付きスポットを追加できるようにするためのもの。
 export type Photo = {
-  file: string
+  file?: string
+  imageUrl?: string
   stationId: string
   spotId?: string
   title: string
@@ -45,7 +50,7 @@ export type Photo = {
 }
 
 export const allPhotos: Photo[] = [
-  ...photos, ...photosJr, ...photosConnections, ...photosMetro, ...photosTown, ...photosHubs, ...photosRail, ...photosScene,
+  ...photos, ...photosJr, ...photosConnections, ...photosMetro, ...photosTown, ...photosHubs, ...photosRail, ...photosScene, ...photosRemote,
 ]
 
 const spotPhotos = new Map<string, Photo>()
@@ -60,6 +65,7 @@ export function photoFor(spot: Spot) {
   return spotPhotos.get(spot.id) ?? stationPhotos.get(spot.stationId)
 }
 
-export function photoPath(filename: string) {
-  return `${import.meta.env.BASE_URL}photos/${filename}`
+export function photoPath(photo: Photo | string) {
+  if (typeof photo === 'string') return `${import.meta.env.BASE_URL}photos/${photo}`
+  return photo.imageUrl ?? `${import.meta.env.BASE_URL}photos/${photo.file}`
 }

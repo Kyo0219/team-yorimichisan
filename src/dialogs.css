@@ -193,3 +193,10 @@
 .nearby-links { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px; margin-top: 6px; font-size: 13px; }
 .nearby-links a { display: inline-flex; align-items: center; gap: 4px; min-height: 38px; }
 .credits .sources p { margin-top: 8px; font-size: 13px; }
+
+/* スポット共有 */
+.share-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.share-row .text-button { gap: 7px; }
+.share-row .text-button svg { width: 17px; height: 17px; }
+.share-row span { font-size: 13px; color: var(--muted); }
+.photo-source summary { min-height: 40px; display: flex; align-items: center; }

@@ -95,7 +95,7 @@ export function Credits() {
         <h3>写真（{allPhotos.length}枚）</h3>
         <p>「駅周辺の風景」「駅の風景」は、その駅や周辺の街を紹介する参考写真です。</p>
         {allPhotos.map(p =>
-          <div className="credit" key={p.file}>
+          <div className="credit" key={p.file ?? p.imageUrl}>
             <External href={p.sourceUrl}>{p.title}</External> ／ {p.author} ／ <External href={p.licenseUrl}>{p.license}</External>
             <p className="fine">{p.note}</p>
           </div>

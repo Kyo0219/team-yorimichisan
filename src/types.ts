@@ -87,4 +87,5 @@ export type Spot = ReviewedSpot | MapSpot
 
 export type Criteria = { budget: number | null; minutes: number | null; tags: Tag[] }
 export type Visit = { stationId: string; spotId: string; date: string }
-export type Notebook = { route: Route | null; favorites: string[]; visits: Visit[] }
+// recent は後から足した項目なので、旧保存データには無くてもよい。
+export type Notebook = { route: Route | null; favorites: string[]; visits: Visit[]; recent?: string[] }

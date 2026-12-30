@@ -162,15 +162,15 @@ main { flex: 1; }
 }
 .illustrated .caption { color: #65563d; background: #fbf9f3ed; }
 .spot-photo img { position: absolute; inset: 0; height: 100%; width: 100%; object-fit: cover; transition: transform .4s; }
-.caption { position: absolute; bottom: 6px; left: 8px; background: #132d24b8; padding: 2px 7px; color: white; border-radius: 4px; font-size: 10px; }
-.bookmark { width: 38px; height: 38px; color: #295549; background: #fffffff5; box-shadow: 0 1px 6px #20332f22; }
+.caption { position: absolute; bottom: 6px; left: 8px; background: #132d24d9; padding: 3px 8px; color: white; border-radius: 4px; font-size: 11px; line-height: 1.5; }
+.bookmark { width: 44px; height: 44px; color: #295549; background: #fffffff5; box-shadow: 0 1px 6px #20332f22; }
 .bookmark svg { width: 20px; height: 20px; }
 .spot-card .bookmark { position: absolute; top: 11px; right: 11px; }
 .bookmark.saved { color: white; background: var(--green); }
 .card-info { padding: 16px 17px 18px; display: flex; flex-direction: column; width: 100%; flex: 1; }
 .location {
   display: flex; font-weight: 500; align-items: center; flex-wrap: wrap; gap: 5px;
-  line-height: 1.5; font-size: 12px; color: var(--green); letter-spacing: .025em;
+  line-height: 1.5; font-size: 13px; color: var(--green); letter-spacing: .025em;
 }
 .location svg { width: 15px; height: 15px; }
 .sep { margin: 0 4px; width: 1px; height: 11px; background: #b7c4bc; }
@@ -216,7 +216,7 @@ main { flex: 1; }
   .shelf { gap: 13px; }
   .card-info { padding: 12px; }
   .spot-name { font-size: 15px; }
-  .facts { gap: 5px 11px; font-size: 12px; }
+  .facts { gap: 5px 11px; font-size: 12.5px; }
   .location { gap: 3px; }
 }
 @media (max-width:760px) {
@@ -273,10 +273,10 @@ main { flex: 1; }
   .cards .open-spot { flex-direction: row; }
   .cards .spot-photo { width: 31%; aspect-ratio: auto; }
   .cards .card-info { padding: 14px 14px 15px; min-height: 128px; }
-  .cards .location, .cards .spot-name { padding-right: 32px; }
+  .cards .location, .cards .spot-name { padding-right: 38px; }
   .cards .spot-name { margin-bottom: 8px; }
   .cards .bookmark { top: 6px; right: 5px; box-shadow: none; }
-  .cards .caption { font-size: 9px; padding: 1px 4px; left: 4px; }
+  .cards .caption { font-size: 10px; padding: 2px 5px; left: 4px; }
 }
 @media (max-width:370px) {
   .wrap { width: calc(100% - 32px); }
@@ -321,4 +321,16 @@ main { flex: 1; }
   .cards .map-print { width: 100%; }
   .cards .map-print small { display: none; }
   .cards .map-print b { font-size: 11px; }
+}
+
+/* 長い一覧から先頭へ戻るボタン。下部ナビと重ならない位置に置く。 */
+.back-to-top {
+  position: fixed; z-index: 7; right: 18px; bottom: 24px;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 46px; padding: 10px 16px;
+  border-radius: 999px; background: var(--green); color: white; font-size: 13px; font-weight: 600;
+  box-shadow: 0 6px 18px #21413733;
+}
+.back-to-top svg { width: 17px; height: 17px; }
+@media (max-width:760px) {
+  .back-to-top { right: 14px; bottom: calc(82px + env(safe-area-inset-bottom)); }
 }

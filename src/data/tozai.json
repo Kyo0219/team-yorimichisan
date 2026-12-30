@@ -80,5 +80,27 @@
     "sourceUrl": "https://www.koto-kanko.jp/tourism/detail_spot.php?sid=S00133",
     "mapQuery": "深川公園 江東区富岡",
     "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "chiyoda-library",
+    "stationId": "T07",
+    "name": "千代田区立千代田図書館",
+    "genre": "学び",
+    "action": "千代田区役所の9・10階で、気になる本を一冊手に取って最初の数ページを読んでみよう。",
+    "exit": "4番または6番出口",
+    "walkMinutes": 5,
+    "stayMinutes": 30,
+    "priceYen": 0,
+    "priceNote": "館内での閲覧は無料です。貸出には登録が必要な場合があります。",
+    "hours": "月〜金10:00〜22:00、土10:00〜19:00、日・祝日と12月29日〜30日は10:00〜17:00。第4日曜・年末年始・特別整理期間は休館。",
+    "closedDays": [],
+    "closedWeeks": [{ "day": 0, "weeks": [4] }],
+    "closedRanges": [{ "from": "2026-12-31", "until": "2027-01-03" }],
+    "discount": null,
+    "weather": "rain-ok",
+    "tags": ["ひとり", "静か", "雨の日", "のんびり"],
+    "sourceUrl": "https://www.library.chiyoda.tokyo.jp/chiyoda/",
+    "mapQuery": "千代田区立千代田図書館 千代田区役所",
+    "checkedAt": "2026-12-30"
   }
 ]

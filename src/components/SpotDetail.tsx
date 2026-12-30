@@ -4,6 +4,7 @@ import { closed } from '../lib/calendar'
 import { stationLabel, stationName } from '../lib/route'
 import { nearQuery } from '../lib/guide'
 import { priceText, totalMinutes } from '../lib/roulette'
+import { isUnconfirmedInfo } from '../lib/display'
 import type { MapSpot, ReviewedSpot, Spot } from '../types'
 import { useTrip } from '../useTrip'
 import { Dialog, External } from './Dialog'
@@ -57,17 +58,19 @@ function ReviewedInfo({ spot, date }: { spot: ReviewedSpot; date: string }) {
   const name = stationName(spot.stationId)
   const access = spot.exit.includes(`${name}駅`) ? spot.exit : `${name}駅 ${spot.exit}`
   const mapURL = mapLink(spot.mapQuery ?? `${spot.name} ${name}駅`)
+  const showHours = !isUnconfirmedInfo(spot.hours) || !!spot.validUntil || closed(spot, date)
+  const showDiscount = !isUnconfirmedInfo(spot.discount)
   return (
     <>
       <dl className="detail-list">
         <div><dt><Footprints />アクセス</dt><dd>{access}{spot.walkMinutes > 0 && `　徒歩約${spot.walkMinutes}分`}{spot.walkEstimate && <span>徒歩時間は編集時の推定です。</span>}</dd></div>
         <div><dt><Clock3 />所要時間</dt><dd>約{totalMinutes(spot)}分<span>徒歩往復 {spot.walkMinutes * 2}分 ＋ 滞在 {spot.stayMinutes}分</span></dd></div>
         <div><dt><Wallet />予算</dt><dd>{priceText(spot.priceYen)}<span>{spot.priceNote}</span></dd></div>
-        <div><dt><CalendarDays />営業案内</dt><dd>{spot.hours}
+        {showHours && <div><dt><CalendarDays />営業案内</dt><dd>{!isUnconfirmedInfo(spot.hours) && spot.hours}
           {spot.validUntil && <span>掲載期間　{spot.validFrom} 〜 {spot.validUntil}</span>}
           {closed(spot, date) && <span className="error">本日は休業予定です。</span>}
-        </dd></div>
-        <div><dt><GraduationCap />学割</dt><dd>{spot.discount ?? '特典情報は未確認です。'}</dd></div>
+        </dd></div>}
+        {showDiscount && <div><dt><GraduationCap />学割</dt><dd>{spot.discount}</dd></div>}
       </dl>
       <div className="detail-links">
         <External href={mapURL}><MapPinned />地図を見る</External>

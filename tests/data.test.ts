@@ -23,6 +23,7 @@ test('スポットID・駅・分類・料金・所要時間・出典を確認', 
     check(genres.includes(s.genre), 'genre')
     check(s.tags.length && s.tags.every(t => tags.includes(t)) && new Set(s.tags).size === s.tags.length, 'tags')
     check(s.discount === null || (typeof s.discount === 'string' && s.discount.trim()), 'discount')
+    if (s.weather !== undefined) check(s.weather === 'rain-ok' || s.weather === 'sunny', 'weather')
     check(s.priceYen === null || (Number.isInteger(s.priceYen) && s.priceYen >= 0), 'priceYen')
     check(Number.isInteger(s.walkMinutes) && s.walkMinutes >= 0, 'walkMinutes')
     if (s.walkEstimate !== undefined) check(typeof s.walkEstimate === 'boolean', 'walkEstimate')

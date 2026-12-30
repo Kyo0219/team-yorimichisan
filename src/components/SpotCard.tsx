@@ -1,9 +1,10 @@
-import { Bookmark, BookOpen, Clock3, Coffee, Footprints, Landmark, MapPin, MapPinned, Palette, Trees, Wallet } from 'lucide-react'
+import { Bookmark, BookOpen, Clock3, CloudRain, Coffee, Footprints, Landmark, MapPin, MapPinned, Palette, Sun, Trees, Wallet } from 'lucide-react'
 import { photoFor, photoPath } from '../data'
 import { closed } from '../lib/calendar'
 import { stationLabel, stationName } from '../lib/route'
 import { prefectures, stationMap } from '../data/rail'
 import { priceText, totalMinutes } from '../lib/roulette'
+import { weatherFor, weatherLabel } from '../lib/display'
 import type { Spot } from '../types'
 import { useTrip } from '../useTrip'
 
@@ -76,12 +77,21 @@ export function SpotPhoto({ spot, caption = false }: { spot: Spot; caption?: boo
   )
 }
 
+function WeatherFact({ spot }: { spot: Spot }) {
+  const weather = weatherFor(spot)
+  const Icon = weather === 'rain-ok' ? CloudRain : Sun
+  return <span className={`weather-fact ${weather}`} title={weather === 'rain-ok' ? '屋内中心で、雨の日でも行きやすい目安です' : '屋外中心で、晴れた日がおすすめの目安です'}>
+    <Icon aria-hidden="true" />{weatherLabel[weather]}
+  </span>
+}
+
 export function SpotFacts({ spot, walk = false }: { spot: Spot; walk?: boolean }) {
   if (spot.walkMinutes === null) {
     return (
       <span className="facts map-facts">
         <span><MapPinned />{spot.kind === 'place' ? '地図の候補' : '駅周辺マップ'}</span>
         {spot.distance && <span>直線 約{spot.distance}m</span>}
+        <WeatherFact spot={spot} />
         {walk && <span>料金・時間は未確認</span>}
       </span>
     )
@@ -91,6 +101,7 @@ export function SpotFacts({ spot, walk = false }: { spot: Spot; walk?: boolean }
       {walk && <span><Footprints />{spot.walkMinutes ? `徒歩${spot.walkMinutes}分` : '駅直結'}</span>}
       <span><Clock3 />約{totalMinutes(spot)}分</span>
       <span><Wallet />{priceText(spot.priceYen)}</span>
+      <WeatherFact spot={spot} />
     </span>
   )
 }

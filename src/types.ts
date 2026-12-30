@@ -4,6 +4,8 @@ export const moods = ['静か', 'リフレッシュ', 'お腹すいた', '甘い
 export const tags = [...companions, ...moods] as const
 export type Genre = typeof genres[number]
 export type Tag = typeof tags[number]
+// スポットカードの天気表示。データで指定しない場合は表示側で仮判定する。
+export type WeatherFit = 'rain-ok' | 'sunny'
 
 // id はスタンプやスポットで共有し、code は選択した路線の駅番号。
 export type Station = {
@@ -58,6 +60,7 @@ type SpotBase = {
   validFrom?: string
   validUntil?: string
   discount: string | null
+  weather?: WeatherFit
   tags: Tag[]
   sourceUrl: string
   additionalUrls?: string[]

@@ -136,6 +136,14 @@
 .filter-form .fine { margin-top: 8px; }
 .form-actions { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; padding-top: 22px; border-top: 1px dashed #bfcfbe; }
 .ai-form textarea { width: 100%; margin-top: 15px; display: block; resize: vertical; }
+.example-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.example-chips button {
+  min-height: 38px; padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 500;
+  color: var(--green); background: var(--soft); border: 1px solid #cfdccf;
+}
+.example-chips button[aria-pressed=true] { color: var(--white); background: var(--green); border-color: var(--green); }
+.example-chips button:disabled { opacity: .5; }
+@media (hover:hover) { .example-chips button:not(:disabled):hover { background: #dce8dc; } }
 .ai-note { margin: 12px 0 19px; padding: 15px; border-radius: 10px; background: #eef4f5; color: #355563; font-size: 13px; }
 .ai-note p { font-size: 12px; margin-top: 6px; }
 .ai-form .error { margin-bottom: 14px; }

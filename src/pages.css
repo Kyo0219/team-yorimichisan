@@ -129,6 +129,21 @@ progress::-webkit-progress-value { background: var(--green); border-radius: 6px;
 .suggestion-actions { display: flex; gap: 9px; margin-top: 20px; }
 .suggestion-actions .button { flex: 1; padding-inline: 6px; }
 .suggestion-body .facts { border-top: 1px dashed #c3cdc0; padding-top: 17px; }
+.suggestion.is-spinning .spot-photo, .suggestion.is-spinning .suggestion-body { opacity: .35; filter: saturate(.65); }
+.spin-overlay {
+  position: absolute; z-index: 2; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  color: var(--darker); background: #fffefa99; backdrop-filter: blur(2px); text-align: center;
+}
+.spin-overlay svg { width: 42px; height: 42px; color: var(--green); animation: spin-dice .55s ease-in-out infinite alternate; }
+.spin-overlay strong { font-family: var(--serif); font-size: 22px; letter-spacing: .06em; }
+.spin-dots { display: flex; gap: 6px; }
+.spin-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--sage); animation: spin-dot .6s ease-in-out infinite alternate; }
+.spin-dots i:nth-child(2) { animation-delay: .15s; }
+.spin-dots i:nth-child(3) { animation-delay: .3s; }
+.spin-icon { animation: spin-icon .7s linear infinite; }
+@keyframes spin-dice { from { transform: rotate(-10deg) translateY(2px); } to { transform: rotate(12deg) translateY(-3px); } }
+@keyframes spin-dot { from { opacity: .35; transform: translateY(0); } to { opacity: 1; transform: translateY(-4px); } }
+@keyframes spin-icon { to { transform: rotate(360deg); } }
 .draw-note { margin: 15px auto 0; }
 .draw-bottom { margin: 13px 0 18px; display: flex; justify-content: center; align-items: center; gap: 12px; }
 .mobile-spin { display: none; }

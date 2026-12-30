@@ -739,3 +739,35 @@ test('周辺の候補に使った駅の参考写真には説明と出典があ�
   expect(images.some(url => url.includes('photos/view-'))).toBeTruthy()
   expect(images.every(url => url.startsWith(baseURL!) || url.startsWith('data:'))).toBeTruthy()
 })
+
+test('カードの天気・詳細の省略・ルーレット演出・相談チップを使える', async ({ page }) => {
+  await page.goto('./')
+  const firstCard = page.locator('.shelf .spot-card').first()
+  await expect(firstCard).toContainText(/雨OK|晴れ推奨/)
+  const box = await firstCard.boundingBox()
+  const viewport = page.viewportSize()!
+  expect(box).not.toBeNull()
+  expect(box!.y).toBeLessThan(viewport.height)
+
+  await sample(page)
+  const before = await page.locator('.suggestion h2').innerText()
+  await button(page, 'もう一度回す').click()
+  await expect(page.getByText('駅を探しています…')).toBeVisible()
+  await expect(page.locator('.suggestion h2')).not.toHaveText(before)
+  await expect(page.getByText('駅を探しています…')).toHaveCount(0)
+
+  await page.getByRole('button', { name: /言葉で相談/ }).click()
+  await button(page, 'ワンコインで甘いもの食べたい').click()
+  await expect(page.getByLabel('今の気分や希望')).toHaveValue('ワンコインで甘いもの食べたい')
+  await button(page, '閉じる').click()
+
+  await nav(page, 'さがす')
+  await page.getByRole('button', { name: /T07.*九段下/ }).click()
+  const library = page.locator('.spot-card').filter({ hasText: '千代田区立千代田図書館' })
+  await expect(library).toContainText('雨OK')
+  await library.locator('.open-spot').click()
+  const detail = page.getByRole('dialog')
+  await expect(detail).toContainText('営業案内')
+  await expect(detail).not.toContainText('特典情報は未確認です')
+  await expect(detail.locator('.detail-list')).not.toContainText('学割')
+})

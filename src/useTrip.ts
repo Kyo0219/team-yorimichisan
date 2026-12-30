@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react'
-import { addVisit, emptyBook, parseBook, progress, STORAGE_KEY } from './lib/notebook'
+import { addRecent, addVisit, emptyBook, parseBook, progress, STORAGE_KEY } from './lib/notebook'
 import { lineOf, routeStations, sample } from './lib/route'
 import { forSection } from './lib/guide'
 import { japanDate, published } from './lib/calendar'
@@ -27,7 +27,7 @@ export function useTripState() {
   const [{ book, unavailable }, setStorage] = useState(read)
   const [date, setDate] = useState(() => japanDate())
   const [page, setPage] = useState(fromHash)
-  const [overlay, show] = useState<Overlay>(null)
+  const [overlay, setOverlay] = useState<Overlay>(null)
   const [toast, notify] = useState<Toast | null>(null)
   const route = book.route ?? sample
   const line = lineOf(route.lineId)!
@@ -43,10 +43,10 @@ export function useTripState() {
       const today = japanDate()
       setDate(today)
       // 画面を開いたまま会期を過ぎた場合にも古い詳細を残さない。
-      show(current => current && typeof current === 'object' && !published(current, today) ? null : current)
+      setOverlay(current => current && typeof current === 'object' && !published(current, today) ? null : current)
     }
     const onHash = () => {
-      show(null)
+      setOverlay(null)
       notify(null)
       setPage(fromHash())
       window.scrollTo(0, 0)
@@ -72,7 +72,7 @@ export function useTripState() {
   }, [toast])
 
   function navigate(next: Page) {
-    show(null)
+    setOverlay(null)
     notify(null)
     setPage(next)
     if (fromHash() !== next) location.hash = next
@@ -110,9 +110,22 @@ export function useTripState() {
     if (!overlay) notify({ text: '訪問記録を取り消しました' })
   }
 
+  // スポット詳細を開いたら「最近見た」に残し、あとで見返せるようにする。
+  function show(next: Overlay) {
+    setOverlay(next)
+    if (next && typeof next === 'object') {
+      const recent = addRecent(book.recent, next.id)
+      if (recent.join() !== (book.recent ?? []).join()) save({ recent })
+    }
+  }
+
+  function clearRecent() {
+    save({ recent: [] })
+  }
+
   return {
     book, unavailable, page, navigate, overlay, show, toast, date, line, section, visibleSpots, stats,
-    setRoute, toggleFavorite, visit, unvisit,
+    setRoute, toggleFavorite, visit, unvisit, clearRecent,
   }
 }
 

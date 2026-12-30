@@ -136,6 +136,14 @@
 .filter-form .fine { margin-top: 8px; }
 .form-actions { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; padding-top: 22px; border-top: 1px dashed #bfcfbe; }
 .ai-form textarea { width: 100%; margin-top: 15px; display: block; resize: vertical; }
+.example-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.example-chips button {
+  min-height: 38px; padding: 7px 13px; border-radius: 999px; font-size: 13px; font-weight: 500;
+  color: var(--green); background: var(--soft); border: 1px solid #cfdccf;
+}
+.example-chips button[aria-pressed=true] { color: var(--white); background: var(--green); border-color: var(--green); }
+.example-chips button:disabled { opacity: .5; }
+@media (hover:hover) { .example-chips button:not(:disabled):hover { background: #dce8dc; } }
 .ai-note { margin: 12px 0 19px; padding: 15px; border-radius: 10px; background: #eef4f5; color: #355563; font-size: 13px; }
 .ai-note p { font-size: 12px; margin-top: 6px; }
 .ai-form .error { margin-bottom: 14px; }
@@ -185,3 +193,10 @@
 .nearby-links { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px; margin-top: 6px; font-size: 13px; }
 .nearby-links a { display: inline-flex; align-items: center; gap: 4px; min-height: 38px; }
 .credits .sources p { margin-top: 8px; font-size: 13px; }
+
+/* スポット共有 */
+.share-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.share-row .text-button { gap: 7px; }
+.share-row .text-button svg { width: 17px; height: 17px; }
+.share-row span { font-size: 13px; color: var(--muted); }
+.photo-source summary { min-height: 40px; display: flex; align-items: center; }

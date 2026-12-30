@@ -19,7 +19,7 @@
 .draw-controls, .stamp-book, .explore-filters { padding: 22px 32px 26px; border-radius: 18px; border: 1px solid var(--line); background: var(--white); }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; }
 .chips button {
-  font-size: 14px; font-weight: 500; min-height: 40px; border-radius: 25px; padding: 8px 18px; gap: 6px;
+  font-size: 14px; font-weight: 500; min-height: 44px; border-radius: 25px; padding: 8px 18px; gap: 6px;
   color: #3c594b; background: var(--white); border: 1px solid #ced7cd;
 }
 .chips button[aria-pressed=true] { background: var(--green); border-color: var(--green); color: var(--white); }
@@ -129,6 +129,21 @@ progress::-webkit-progress-value { background: var(--green); border-radius: 6px;
 .suggestion-actions { display: flex; gap: 9px; margin-top: 20px; }
 .suggestion-actions .button { flex: 1; padding-inline: 6px; }
 .suggestion-body .facts { border-top: 1px dashed #c3cdc0; padding-top: 17px; }
+.suggestion.is-spinning .spot-photo, .suggestion.is-spinning .suggestion-body { opacity: .35; filter: saturate(.65); }
+.spin-overlay {
+  position: absolute; z-index: 2; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  color: var(--darker); background: #fffefa99; backdrop-filter: blur(2px); text-align: center;
+}
+.spin-overlay svg { width: 42px; height: 42px; color: var(--green); animation: spin-dice .55s ease-in-out infinite alternate; }
+.spin-overlay strong { font-family: var(--serif); font-size: 22px; letter-spacing: .06em; }
+.spin-dots { display: flex; gap: 6px; }
+.spin-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--sage); animation: spin-dot .6s ease-in-out infinite alternate; }
+.spin-dots i:nth-child(2) { animation-delay: .15s; }
+.spin-dots i:nth-child(3) { animation-delay: .3s; }
+.spin-icon { animation: spin-icon .7s linear infinite; }
+@keyframes spin-dice { from { transform: rotate(-10deg) translateY(2px); } to { transform: rotate(12deg) translateY(-3px); } }
+@keyframes spin-dot { from { opacity: .35; transform: translateY(0); } to { opacity: 1; transform: translateY(-4px); } }
+@keyframes spin-icon { to { transform: rotate(360deg); } }
 .draw-note { margin: 15px auto 0; }
 .draw-bottom { margin: 13px 0 18px; display: flex; justify-content: center; align-items: center; gap: 12px; }
 .mobile-spin { display: none; }
@@ -162,7 +177,7 @@ progress::-webkit-progress-value { background: var(--green); border-radius: 6px;
   .rail button::before { top: 17px; }
   .rail-node { width: 37px; height: 37px; font-size: 11px; }
   .chips { gap: 7px; }
-  .chips button { font-size: 13px; padding-inline: 12px; min-height: 38px; }
+  .chips button { font-size: 13px; padding-inline: 12px; min-height: 42px; }
   .chips .student-chip { margin-left: 0; }
   .explore-filters .chips { margin-bottom: 6px; }
   .list-head { margin: 13px 0 9px; }
@@ -265,4 +280,27 @@ progress::-webkit-progress-value { background: var(--green); border-radius: 6px;
   .result-criteria span { padding: 4px 9px; }
   .result-nav { margin: 0; }
   .result-nav button { font-size: 12px; }
+}
+
+/* クイック絞り込み・並び替え・最近見たスポット */
+.quick-row { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.quick-row > span { font-size: 13px; font-weight: 600; color: var(--green); }
+.quick-row .chips button { min-height: 40px; padding-inline: 14px; font-size: 13px; }
+.list-head { flex-wrap: wrap; gap: 6px 14px; }
+.list-head strong { display: inline-flex; align-items: center; gap: 7px; }
+.list-head strong svg { width: 18px; height: 18px; color: var(--green); }
+.sort-select { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.sort-select select {
+  min-height: 42px; padding: 7px 30px 7px 11px; border: 1px solid #c6d3c6; border-radius: 10px;
+  background-color: white; color: var(--ink); font-size: 14px; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23265e48' stroke-width='1.7' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-position: right 9px center; background-repeat: no-repeat; background-size: 16px;
+}
+.recent-spots { margin-top: 38px; border-top: 1px dashed #bec9bc; padding-top: 6px; }
+@media (max-width:760px) {
+  .quick-row { margin-top: 10px; padding-top: 10px; gap: 7px 10px; }
+  .quick-row > span { width: 100%; font-size: 12px; }
+  .quick-row .chips button { min-height: 40px; }
+  .sort-select select { min-height: 40px; font-size: 13px; }
+  .recent-spots { margin-top: 28px; }
 }

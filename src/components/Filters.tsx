@@ -62,6 +62,12 @@ type FiltersProps = EditorProps & {
   close: () => void
 }
 const example = '授業で疲れた。ひとりで静かに過ごしたい。500円までで、40分しかない'
+const exampleChips = [
+  'テスト期間で疲れた…',
+  'ワンコインで甘いもの食べたい',
+  '雨の日でも行ける静かな場所',
+  '30分くらいでリフレッシュしたい',
+]
 
 export function Filters({ ai, direct, initial, apply, onResult, close }: FiltersProps) {
   const [manual, setManual] = useState(!ai)
@@ -105,6 +111,12 @@ export function Filters({ ai, direct, initial, apply, onResult, close }: Filters
               <p className="sub">今の気分や使える時間を教えてください。条件に合う場所をすぐに表示します。</p>
               <textarea value={text} maxLength={240} onChange={e => setText(e.target.value)} disabled={busy}
                 aria-label="今の気分や希望" placeholder={example} rows={4} />
+              <div className="example-chips" aria-label="例文">
+                {exampleChips.map(chip =>
+                  <button key={chip} type="button" disabled={busy} aria-pressed={text === chip}
+                    onClick={() => setText(chip)}>{chip}</button>
+                )}
+              </div>
               <button className="subtle-link" disabled={busy} onClick={() => setText(example)}>例文を入れる</button>
               <div className="ai-note">
                 <strong>初回の通信は約360 MB。Wi-Fi 推奨</strong>

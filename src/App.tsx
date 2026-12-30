@@ -1,4 +1,5 @@
-import { Bookmark, CircleHelp, Compass, House, Stamp } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { ArrowUp, Bookmark, CircleHelp, Compass, House, Stamp } from 'lucide-react'
 import { APP_NAME, TEAM_NAME } from './config'
 import { routeKey, sample } from './lib/route'
 import { TripContext, useTripState } from './useTrip'
@@ -19,6 +20,13 @@ const navigation = [
 
 export default function App() {
   const trip = useTripState()
+  const [showTop, setShowTop] = useState(false)
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 700)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
   const { book, unavailable, page, navigate, show, overlay, toast } = trip
   const route = book.route
   const key = routeKey(route ?? sample)
@@ -55,6 +63,10 @@ export default function App() {
       {overlay === 'credits' && <Credits />}
       {overlay && typeof overlay === 'object' && <SpotDetail spot={overlay} />}
       {!overlay && toast && <div className="toast" role="status">{toast.text}</div>}
+      {!overlay && showTop && (page === 'search' || page === 'saved') && (
+        <button className="back-to-top" aria-label="ページの先頭へ戻る"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp />トップへ</button>
+      )}
     </TripContext.Provider>
   )
 }

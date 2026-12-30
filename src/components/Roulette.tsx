@@ -18,6 +18,9 @@ export function Roulette() {
   const [more, setMore] = useState(false)
   const [mode, setMode] = useState<Mode>('spin')
   const [searchCount, setSearchCount] = useState(0)
+  const [spinning, setSpinning] = useState(false)
+  const [spinLabel, setSpinLabel] = useState('駅を探しています…')
+  const spinTimers = useRef<number[]>([])
   const resultHeader = useRef<HTMLHeadingElement>(null)
   const direct = mode !== 'spin'
   const pool = candidates(visibleSpots, criteria, date)
@@ -28,6 +31,9 @@ export function Roulette() {
       window.scrollTo(0, 0)
     }
   }, [searchCount])
+  useEffect(() => () => {
+    spinTimers.current.forEach(timer => window.clearTimeout(timer))
+  }, [])
   const [selectedId, select] = useState(() => draw(options, stats.visited, preferNew)?.id)
   // 別タブから戻ったときも条件と提案を保持する。自由文は保存しない。
   if (page !== 'home') return null
@@ -53,6 +59,28 @@ export function Roulette() {
     setDialog(null)
     setMore(false)
     if (nextMode !== 'spin') setSearchCount(count => count + 1)
+  }
+
+  function spinAgain() {
+    if (spinning) return
+    const nextOptions = candidates(visibleSpots, criteria, date)
+    const result = draw(nextOptions, stats.visited, preferNew, selected?.id)
+    const reveal = () => {
+      setSpinning(false)
+      select(result?.id)
+      setMore(false)
+    }
+    // 動きを減らす設定では、待たせずにすぐ結果を見せる。
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      reveal()
+      return
+    }
+    setSpinLabel('駅を探しています…')
+    setSpinning(true)
+    spinTimers.current = [
+      window.setTimeout(() => setSpinLabel('今日はここ！'), 700),
+      window.setTimeout(reveal, 1000),
+    ]
   }
 
   return (
@@ -83,27 +111,32 @@ export function Roulette() {
       <div className="draw-controls">
         <div className="draw-top">
           <h2>今日の条件</h2>
-          <button className="ai-link" onClick={() => setDialog('ai')}><Sparkles />言葉で相談<span>AI</span></button>
+          <button className="ai-link" disabled={spinning} onClick={() => setDialog('ai')}><Sparkles />言葉で相談<span>AI</span></button>
         </div>
         <div className="draw-bar">
           {choices.map(({ icon: Icon, label, value }) =>
-            <button key={label} className="field-button" onClick={() => setDialog('manual')}>
+            <button key={label} className="field-button" disabled={spinning} onClick={() => setDialog('manual')}>
               <Icon /><span><small>{label}</small><strong>{value || 'おまかせ'}</strong></span><ChevronDown />
             </button>
           )}
           {alternatives.length
-            ? <button className="button primary spin" onClick={() => apply(criteria)}><RotateCw />もう一度回す</button>
-            : <button className="button primary spin" onClick={() => setDialog('manual')}>条件を変更</button>}
+            ? <button className="button primary spin" disabled={spinning} onClick={spinAgain}><RotateCw className={spinning ? 'spin-icon' : undefined} />{spinning ? '回しています…' : 'もう一度回す'}</button>
+            : <button className="button primary spin" disabled={spinning} onClick={() => setDialog('manual')}>条件を変更</button>}
         </div>
         <div className="draw-settings">
-          <label><input type="checkbox" checked={preferNew} onChange={e => setPreferNew(e.target.checked)} />未訪問の駅を優先</label>
-          <button className="subtle-link" onClick={() => apply(noFilters)}>条件をリセット</button>
+          <label><input type="checkbox" disabled={spinning} checked={preferNew} onChange={e => setPreferNew(e.target.checked)} />未訪問の駅を優先</label>
+          <button className="subtle-link" disabled={spinning} onClick={() => apply(noFilters)}>条件をリセット</button>
         </div>
       </div>
       )}
-      <div aria-live="polite" aria-atomic="true">
+      <div aria-live="polite" aria-atomic="true" aria-busy={spinning}>
         {selected ? (
-          <article className="suggestion" key={selected.id}>
+          <article className={`suggestion${spinning ? ' is-spinning' : ''}`} key={selected.id}>
+            {spinning && <div className="spin-overlay" role="status">
+              <Dices aria-hidden="true" />
+              <strong>{spinLabel}</strong>
+              <span className="spin-dots" aria-hidden="true"><i /><i /><i /></span>
+            </div>}
             <SpotPhoto spot={selected} caption />
             <div className="suggestion-body">
               <div className="suggestion-head">
@@ -114,8 +147,8 @@ export function Roulette() {
               <p className="action-copy">{selected.action}</p>
               <SpotFacts spot={selected} walk />
               <div className="suggestion-actions">
-                <button className="button primary" onClick={() => show(selected)}>詳しく見る <ArrowRight /></button>
-                {!direct && !!alternatives.length && <button className="button outline mobile-spin" onClick={() => apply(criteria)}><RotateCw />もう一度回す</button>}
+                <button className="button primary" disabled={spinning} onClick={() => show(selected)}>詳しく見る <ArrowRight /></button>
+                {!direct && !!alternatives.length && <button className="button outline mobile-spin" disabled={spinning} onClick={spinAgain}><RotateCw className={spinning ? 'spin-icon' : undefined} />{spinning ? '回しています…' : 'もう一度回す'}</button>}
               </div>
             </div>
           </article>
@@ -152,7 +185,7 @@ export function Roulette() {
           ) : <>
           <div className="draw-bottom">
             {alternatives.length ? (
-              <button className="text-button" aria-expanded={more} onClick={() => setMore(!more)}>
+              <button className="text-button" disabled={spinning} aria-expanded={more} onClick={() => setMore(!more)}>
                 ほかの候補 {alternatives.length}件 {more ? <ChevronUp /> : <ChevronDown />}
               </button>
             ) : <button className="text-button" onClick={() => setDialog('manual')}>候補は1件です。条件を変更</button>}

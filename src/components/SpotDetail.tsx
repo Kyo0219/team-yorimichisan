@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { ArrowRight, CalendarDays, Clock3, ExternalLink, Footprints, GraduationCap, MapPin, MapPinned, Stamp as StampIcon, Undo2, Wallet } from 'lucide-react'
+import { ArrowRight, CalendarDays, Clock3, ExternalLink, Footprints, GraduationCap, MapPin, MapPinned, Share2, Stamp as StampIcon, Undo2, Wallet } from 'lucide-react'
 import { closed } from '../lib/calendar'
 import { stationLabel, stationName } from '../lib/route'
 import { nearQuery } from '../lib/guide'
 import { priceText, totalMinutes } from '../lib/roulette'
+import { isUnconfirmedInfo, spotShareText } from '../lib/display'
 import type { MapSpot, ReviewedSpot, Spot } from '../types'
 import { useTrip } from '../useTrip'
 import { Dialog, External } from './Dialog'
@@ -57,17 +58,19 @@ function ReviewedInfo({ spot, date }: { spot: ReviewedSpot; date: string }) {
   const name = stationName(spot.stationId)
   const access = spot.exit.includes(`${name}駅`) ? spot.exit : `${name}駅 ${spot.exit}`
   const mapURL = mapLink(spot.mapQuery ?? `${spot.name} ${name}駅`)
+  const showHours = !isUnconfirmedInfo(spot.hours) || !!spot.validUntil || closed(spot, date)
+  const showDiscount = !isUnconfirmedInfo(spot.discount)
   return (
     <>
       <dl className="detail-list">
         <div><dt><Footprints />アクセス</dt><dd>{access}{spot.walkMinutes > 0 && `　徒歩約${spot.walkMinutes}分`}{spot.walkEstimate && <span>徒歩時間は編集時の推定です。</span>}</dd></div>
         <div><dt><Clock3 />所要時間</dt><dd>約{totalMinutes(spot)}分<span>徒歩往復 {spot.walkMinutes * 2}分 ＋ 滞在 {spot.stayMinutes}分</span></dd></div>
         <div><dt><Wallet />予算</dt><dd>{priceText(spot.priceYen)}<span>{spot.priceNote}</span></dd></div>
-        <div><dt><CalendarDays />営業案内</dt><dd>{spot.hours}
+        {showHours && <div><dt><CalendarDays />営業案内</dt><dd>{!isUnconfirmedInfo(spot.hours) && spot.hours}
           {spot.validUntil && <span>掲載期間　{spot.validFrom} 〜 {spot.validUntil}</span>}
           {closed(spot, date) && <span className="error">本日は休業予定です。</span>}
-        </dd></div>
-        <div><dt><GraduationCap />学割</dt><dd>{spot.discount ?? '特典情報は未確認です。'}</dd></div>
+        </dd></div>}
+        {showDiscount && <div><dt><GraduationCap />学割</dt><dd>{spot.discount}</dd></div>}
       </dl>
       <div className="detail-links">
         <External href={mapURL}><MapPinned />地図を見る</External>
@@ -88,10 +91,27 @@ function ReviewedInfo({ spot, date }: { spot: ReviewedSpot; date: string }) {
 export function SpotDetail({ spot }: { spot: Spot }) {
   const { show, date, book, visit, unvisit, stats, navigate, section } = useTrip()
   const [stamped, setStamped] = useState(false)
+  const [shareMessage, setShareMessage] = useState('')
   const [first, setFirst] = useState(false)
   const outside = !section.some(s => s.id === spot.stationId)
   const photo = photoFor(spot)
   const record = book.visits.find(v => v.spotId === spot.id)
+
+  async function share() {
+    const text = spotShareText(spot, stationLabel(spot.stationId))
+    const url = location.href.split(/[?#]/)[0]
+    try {
+      if (navigator.share) await navigator.share({ title: spot.name, text, url })
+      else {
+        await navigator.clipboard.writeText(`${text}\n${url}`)
+        setShareMessage('紹介文をコピーしました。')
+      }
+    } catch (error) {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) {
+        setShareMessage('コピーできませんでした。地図や公式情報のリンクをご利用ください。')
+      }
+    }
+  }
 
   function mark() {
     setFirst(!stats.visited.has(spot.stationId))
@@ -126,6 +146,10 @@ export function SpotDetail({ spot }: { spot: Spot }) {
         <h2>{spot.name}</h2>
         <p className="action-copy">{spot.action}</p>
         {spot.walkMinutes === null ? <MapInfo spot={spot} /> : <ReviewedInfo spot={spot} date={date} />}
+        <div className="share-row">
+          <button className="text-button" onClick={share}><Share2 />このスポットを共有</button>
+          <span role="status">{shareMessage}</span>
+        </div>
         {photo && <details className="photo-source">
           <summary>写真と出典</summary>
           <p><External href={photo.sourceUrl}>{photo.title}</External> ／ {photo.author} ／ <External href={photo.licenseUrl}>{photo.license}</External></p>

@@ -226,5 +226,16 @@
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "note": "Wikimedia Commons「National Archives of Japan - Tokyo, Japan - DSC06527.JPG」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
+  },
+  {
+    "stationId": "JC03",
+    "spotId": "yushima-seido",
+    "file": "yushima-seido.webp",
+    "title": "湯島聖堂の大成殿",
+    "author": "Ocdp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Seido_002.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Yushima Seido 002.jpg」。幅960pxに縮小し、WebPに変換。"
   }
 ]

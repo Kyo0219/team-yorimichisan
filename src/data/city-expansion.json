@@ -518,5 +518,33 @@
     "sourceUrl": "https://kofu-tourism.com/course/index.php?p=course-318",
     "mapQuery": "舞鶴城公園 甲府市丸の内1-5-4",
     "checkedAt": "2026-12-30"
+  },
+  {
+    "id": "mishima-rakujuen",
+    "stationId": "s100206",
+    "name": "楽寿園",
+    "genre": "散歩",
+    "action": "湧き水の小浜池と木立の中を歩いて、動物たちにも会いに行こう。",
+    "exit": "三島駅南口",
+    "walkMinutes": 3,
+    "stayMinutes": 60,
+    "priceYen": 300,
+    "priceNote": "個人（15歳以上）300円。中学生以下は無料。",
+    "hours": "4〜10月 9:00〜17:00（最終入園16:30）、11〜3月 9:00〜16:30（最終入園16:00）。月曜休園（祝日の場合は翌日）、年末年始（12月27日〜1月2日）休園。",
+    "closedDays": [
+      1
+    ],
+    "discount": "高校生・専門学校生・大学生は学生証提示で無料。",
+    "weather": "sunny",
+    "tags": [
+      "ひとり",
+      "友だち",
+      "静か",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.city.mishima.shizuoka.jp/site/rakujyuen/5429.html",
+    "mapQuery": "楽寿園 三島市一番町19-3",
+    "checkedAt": "2027-01-02"
   }
 ]

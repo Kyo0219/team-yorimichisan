@@ -237,5 +237,16 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "note": "Wikimedia Commons「Hatonomori Hachiman Shrine 06.JPG」。幅960pxに縮小し、WebPに変換。"
+  },
+  {
+    "stationId": "JC03",
+    "spotId": "yushima-seido",
+    "file": "yushima-seido.webp",
+    "title": "湯島聖堂の大成殿",
+    "author": "Ocdp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Seido_002.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "Wikimedia Commons「Yushima Seido 002.jpg」。幅960pxに縮小し、WebPに変換。"
   }
 ]

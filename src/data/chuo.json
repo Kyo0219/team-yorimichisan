@@ -281,6 +281,30 @@
     "sourceUrl": "https://www.hatonomori-shrine.or.jp/",
     "mapQuery": "鳩森八幡神社 千駄ヶ谷1-1-24",
     "checkedAt": "2026-12-31"
+  },
+  {
+    "id": "yushima-seido",
+    "stationId": "JC03",
+    "name": "湯島聖堂",
+    "genre": "学び",
+    "action": "黒い大成殿と大きな孔子像を眺めて、学問の場所で静かに一息つこう。",
+    "exit": "JR聖橋口",
+    "walkMinutes": 2,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "境内は無料。大成殿の内部は土・日・祝日のみ200円。",
+    "hours": "9:30〜17:00（10〜3月は16:00まで）。大成殿の内部は土・日・祝日10:00から。8月13〜17日と12月29〜31日は休み。",
+    "closedDays": [],
+    "discount": null,
+    "tags": [
+      "ひとり",
+      "友だち",
+      "静か",
+      "リフレッシュ",
+      "のんびり"
+    ],
+    "sourceUrl": "https://www.seido.or.jp/",
+    "mapQuery": "湯島聖堂 文京区湯島1-4-25",
+    "checkedAt": "2027-01-01"
   }
 ]
-

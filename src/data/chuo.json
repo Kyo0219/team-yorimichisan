@@ -262,6 +262,26 @@
     "mapQuery": "風の散歩道 三鷹駅 南口 玉川上水",
     "checkedAt": "2026-12-17"
   },
+{
+    "id": "hatonomori-hachiman-shrine",
+    "stationId": "JB12",
+    "name": "鳩森八幡神社",
+    "genre": "散歩",
+    "action": "境内にある都内最古級の富士塚に登って、一息ついてみよう。",
+    "exit": "JR千駄ヶ谷駅 改札",
+    "walkMinutes": 5,
+    "walkEstimate": true,
+    "stayMinutes": 20,
+    "priceYen": 0,
+    "priceNote": "参拝無料。",
+    "hours": "終日参拝可（社務所は9:00〜17:00目安）",
+    "closedDays": [],
+    "discount": null,
+    "tags": ["ひとり", "友だち", "静か", "リフレッシュ", "のんびり"],
+    "sourceUrl": "https://www.hatonomori-shrine.or.jp/",
+    "mapQuery": "鳩森八幡神社 千駄ヶ谷1-1-24",
+    "checkedAt": "2026-12-31"
+  },
   {
     "id": "yushima-seido",
     "stationId": "JC03",

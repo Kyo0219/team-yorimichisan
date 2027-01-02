@@ -228,6 +228,17 @@
     "note": "Wikimedia Commons「National Archives of Japan - Tokyo, Japan - DSC06527.JPG」。幅960pxに縮小してWebPに変換。画面によっては写真の一部を表示。"
   },
   {
+    "stationId": "JB12",
+    "spotId": "hatonomori-hachiman-shrine",
+    "file": "hatonomori-hachiman-shrine.webp",
+    "title": "鳩森八幡神社の拝殿",
+    "author": "Thirteen-fri",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatonomori_Hachiman_Shrine_06.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Wikimedia Commons「Hatonomori Hachiman Shrine 06.JPG」。幅960pxに縮小し、WebPに変換。"
+  },
+  {
     "stationId": "JC03",
     "spotId": "yushima-seido",
     "file": "yushima-seido.webp",
